@@ -2,927 +2,806 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<!-- Google tag (gtag.js) -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Solo Founder for the Autonomous Era · Founder Briefing · DigiPie International PBC</title>
+<link rel="icon" href="assets/bwrci-crest-sm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000a1e;--ink-2:#030d24;--line:rgba(212,175,95,.2);--panel:rgba(255,255,255,.035);--gold:#d4af5f;--gold-hi:#f1d78f;--gold-grad:linear-gradient(135deg,#f3dc95,#d4af5f 45%,#a8823a);--white:#f6f2e8;--dim:rgba(246,242,232,.74);--muted:rgba(246,242,232,.5);--teal:#5ff0dc;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--mono:'Space Mono',ui-monospace,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{background:var(--ink);color:var(--white);font-family:var(--sans);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+
+/* ── slide frame ── */
+.slide{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:6vh 5vw 9vh;scroll-snap-align:start;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.05)}
+.slide:nth-child(even){background:var(--ink-2)}
+.slide-in{width:100%;max-width:1400px;position:relative;z-index:2}
+.sf{position:absolute;left:5vw;right:5vw;bottom:2.6vh;display:flex;justify-content:space-between;align-items:center;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);z-index:3}
+.sf>span:first-child{display:flex;align-items:center;gap:10px}.sf-r{white-space:nowrap}
+.sf img{width:20px}
+
+/* ── hero ── */
+.hero{background:var(--ink)}
+.hero-grid{display:grid;grid-template-columns:minmax(240px,.8fr) 1.6fr;gap:5vw;align-items:center}
+.portrait{position:relative;text-align:center}
+.face{width:100%;max-width:min(320px,40vh);aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto;border:3px solid transparent;background:linear-gradient(var(--ink),var(--ink)) padding-box,var(--gold-grad) border-box;box-shadow:0 0 0 10px rgba(212,175,95,.08),0 30px 90px rgba(0,0,0,.6),0 0 90px rgba(212,175,95,.22)}
+.badge{position:absolute;width:24%;max-width:86px;right:12%;top:min(240px,30vh);filter:drop-shadow(0 6px 20px rgba(0,0,0,.6)) drop-shadow(0 0 20px rgba(212,175,95,.4))}
+.hbooks{display:flex;justify-content:center;gap:16px;margin-top:3vh}
+.hbooks img{width:min(130px,16vh);aspect-ratio:2/3;object-fit:cover;border-radius:4px;background:#0a1430;box-shadow:0 20px 50px rgba(0,0,0,.65),0 0 0 1px rgba(212,175,95,.3)}
+.hbooks img:first-child{transform:rotate(-3deg)}.hbooks img:last-child{transform:rotate(3deg)}
+.hbooks-cap{margin-top:1.6vh;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hq{font-family:var(--serif);font-style:italic;font-size:clamp(1.05rem,1.4vw,1.3rem);color:var(--gold-hi);border-left:2px solid var(--gold);padding-left:16px;margin-top:2.2vh;max-width:760px}
+.hero-bg{position:absolute;inset:0;background:url(assets/hero.jpg) center/cover no-repeat;opacity:.55;z-index:0}
+.hero::before{content:'';position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,rgba(0,10,30,.3),rgba(0,10,30,.8) 62%,rgba(0,10,30,.97)),linear-gradient(to bottom,rgba(0,10,30,.5),transparent 35%,rgba(0,10,30,.6))}
+.mottos{display:grid;grid-template-columns:1fr auto 1fr;gap:30px;align-items:center;margin-bottom:2.2vh}
+.motto{font-family:var(--serif);font-style:italic;font-size:clamp(1rem,1.9vw,1.7rem);letter-spacing:.14em}
+.motto.l{text-align:right}.motto.r{text-align:left;font-style:normal;letter-spacing:.32em}
+.crest{width:clamp(90px,9vw,130px);filter:drop-shadow(0 0 34px rgba(212,175,95,.5))}
+.prep{font-weight:600;font-size:clamp(.66rem,.95vw,.82rem);letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-family:var(--serif);font-weight:700;text-transform:uppercase;font-size:clamp(2.8rem,6.4vw,6.2rem);line-height:.9;letter-spacing:.05em;margin:1.4vh 0 0;text-shadow:0 4px 40px rgba(0,0,0,.6)}
+.hero h1 em{display:block;text-transform:none;font-style:italic;font-weight:500;color:var(--gold-hi);font-size:.48em;letter-spacing:.04em;margin-top:.2em}
+.byline{font-family:var(--mono);font-size:clamp(.7rem,1vw,.85rem);letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin:2.4vh 0 2.2vh}
+.byline b{color:var(--white);font-weight:700}
+.statement{max-width:800px;font-size:clamp(1rem,1.45vw,1.3rem);line-height:1.65;color:var(--white);text-shadow:0 2px 18px rgba(0,0,0,.7)}
+.statement strong{color:var(--gold-hi);font-weight:500}
+.hstats{display:flex;justify-content:flex-start;gap:clamp(18px,4vw,60px);margin-top:3.4vh;flex-wrap:wrap}
+.hstats div{text-align:center}
+.hstats b{display:block;font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,3rem);font-weight:700;color:var(--gold-hi);line-height:1}
+.hstats span{font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* ── index slide ── */
+.ix h2{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,4vw,3.4rem);text-align:center;line-height:1.05}
+.ix h2 em{font-style:italic;color:var(--gold-hi);font-weight:500}
+.ix .prep{display:block;text-align:center;margin-bottom:1.4vh}
+.ix-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:4vh;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.ix-grid a{background:var(--ink-2);padding:2.2vh 1.6vw;display:flex;flex-direction:column;gap:4px;transition:background .2s}
+.ix-grid a:hover{background:#0a1838}
+.ix-grid i{font-family:var(--serif);color:var(--gold);font-size:1rem;letter-spacing:.1em}
+.ix-grid b{font-family:var(--serif);font-size:clamp(1.2rem,1.7vw,1.55rem);font-weight:600;line-height:1.1}
+.ix-grid span{font-size:.86rem;color:var(--dim)}
+.ix-band{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:2vh;text-align:center;font-family:var(--mono);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+
+/* ── initiative slide ── */
+.ini-grid{display:grid;grid-template-columns:1.08fr 1fr;gap:5vw;align-items:center}
+.ini.flip .ini-art{order:-1}
+.meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:1.8vh}
+.no{font-family:var(--serif);font-style:italic;font-size:1.2rem;color:var(--gold);letter-spacing:.1em}
+.dom{font-family:var(--mono);font-size:.76rem;letter-spacing:.06em;color:var(--dim);border-bottom:1px solid var(--line)}
+a.dom:hover{color:var(--gold-hi)}
+.tag{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid}
+.tag::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}
+.t-live,.t-demo{color:#7cf0a8;border-color:rgba(124,240,168,.35)}
+.t-sim{color:#ffd166;border-color:rgba(255,209,102,.35)}
+.t-dev,.t-prop{color:#9fb6ff;border-color:rgba(159,182,255,.35)}
+.ini h2{font-family:var(--serif);font-weight:700;text-transform:uppercase;font-size:clamp(2.2rem,4vw,3.6rem);line-height:.96;letter-spacing:.03em}
+.ini h2 em{display:block;text-transform:none;font-style:italic;font-weight:500;color:var(--gold-hi);font-size:.62em;letter-spacing:.02em;margin-top:.25em}
+.role{font-weight:600;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:1.8vh 0 1.4vh}
+.pitch{font-family:var(--serif);font-size:clamp(1.15rem,1.55vw,1.42rem);line-height:1.4;color:var(--white);border-left:2px solid var(--gold);padding-left:18px;margin-bottom:2.2vh}
+.facts{display:grid;gap:1.1vh}
+.facts div{display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:baseline}
+.facts dt{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.facts dd{font-size:clamp(.88rem,1vw,.98rem);color:var(--dim)}
+.entity:empty{display:none}
+.entity{margin-top:1.6vh;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;color:var(--muted)}
+.teal .no,.teal .role{color:var(--teal)}.teal h2 em{color:#9efff0}.teal .pitch{border-color:var(--teal)}.teal .facts dt{color:var(--teal)}
+
+/* art */
+.frame{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 80px rgba(212,175,95,.08)}
+.frame img{width:100%;height:auto}
+.covers{position:relative;height:min(62vh,520px)}
+.covers img{position:absolute;width:60%;border-radius:6px;box-shadow:0 40px 90px rgba(0,0,0,.7),0 0 0 1px rgba(212,175,95,.25)}
+.covers .c1{left:4%;top:0;transform:rotate(-4deg);z-index:2}.covers .c2{right:4%;top:8%;transform:rotate(5deg);filter:brightness(.82)}
+.qvn-art{max-width:480px;margin:0 auto;text-align:center}
+.qvn-art svg{width:100%;height:auto;filter:drop-shadow(0 0 30px rgba(95,240,220,.25))}
+.qvn-tags{display:flex;justify-content:center;gap:10px;margin-top:12px}
+.qvn-tags span{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:#9efff0;border:1px solid rgba(95,240,220,.3);border-radius:999px;padding:4px 16px}
+.quorum{position:relative;aspect-ratio:1;max-width:min(480px,60vh);margin:0 auto}
+.quorum::before{content:'';position:absolute;inset:9%;border-radius:50%;border:1px dashed rgba(212,175,95,.35)}
+.q-lines{position:absolute;inset:0;width:100%;height:100%}
+.q-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff6d2,#f1d78f 22%,#b88a33 70%,#5c4114);box-shadow:0 0 70px rgba(241,215,143,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#1a1206;z-index:2}
+.q-core b{font-family:var(--serif);font-weight:700;font-size:clamp(.9rem,1.5vw,1.3rem);letter-spacing:.08em}
+.q-core span{font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase}
+.q-seat{position:absolute;width:21%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:rgba(0,10,30,.88);border:1px solid var(--c);box-shadow:0 0 24px color-mix(in srgb,var(--c) 45%,transparent);z-index:2}
+.q-seat b{font-family:var(--serif);font-size:clamp(.78rem,1.2vw,1rem);font-weight:600}
+.q-seat span{font-family:var(--mono);font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
+.shelf{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end;max-width:560px;margin:0 auto}
+.book{text-align:center}
+.book img{border-radius:5px;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 1px rgba(212,175,95,.22);background:#0a1430;aspect-ratio:2/3;object-fit:cover;width:100%}
+.book.mid img{transform:scale(1.08);transform-origin:bottom}
+.book small{display:block;margin-top:14px;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pie-wrap{position:relative;max-width:min(440px,58vh);margin:0 auto;aspect-ratio:1}
+.pie{position:absolute;inset:14%;border-radius:50%;background:conic-gradient(from -90deg,#f1d78f 0 25%,#c79a45 0 50%,#8a6a2c 0 75%,#e4c271 0 100%);box-shadow:0 0 90px rgba(212,175,95,.25)}
+.pie::after{content:'';position:absolute;inset:30%;border-radius:50%;background:var(--ink-2)}
+.pie-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2}
+.pie-center b{font-family:var(--serif);font-size:2rem;font-weight:700;letter-spacing:.06em}
+.pie-center span{font-family:var(--mono);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.pie-label{position:absolute;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);background:rgba(0,10,30,.85);border:1px solid var(--line);border-radius:999px;padding:5px 11px}
+.tower-label{text-align:center;margin-bottom:2vh}
+.tower-label b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:700}
+.tower-label span{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#9efff0}
+.tower-wrap{display:flex;align-items:flex-end;justify-content:center;gap:24px;background:radial-gradient(ellipse at 50% 100%,rgba(95,240,220,.16),transparent 70%)}
+.tower{display:flex;flex-direction:column-reverse;gap:3px;padding:7px;border:1px solid rgba(95,240,220,.35);border-radius:10px 10px 4px 4px;background:rgba(2,20,24,.8)}
+.tower i{display:block;height:min(1.5vh,12px);border-radius:3px;background:rgba(95,240,220,.12);border:1px solid rgba(95,240,220,.18)}
+.tower i.on{background:linear-gradient(90deg,#3fd6c1,#9efff0);border-color:transparent;box-shadow:0 0 8px rgba(95,240,220,.5)}
+.t1{width:110px}.t2{width:78px;opacity:.75}.t3{width:64px;opacity:.55}
+.session{background:linear-gradient(160deg,#0b1736,#030d24);border:1px solid var(--line);border-radius:16px;padding:22px;max-width:500px;margin:0 auto;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.session-top{display:flex;justify-content:space-between;margin-bottom:16px;font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.live-dot{color:#ff7a7a;display:inline-flex;align-items:center;gap:7px}
+.live-dot::before{content:'';width:8px;height:8px;border-radius:50%;background:#ff5a5a;box-shadow:0 0 10px #ff5a5a}
+.seats{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:min(40vh,300px)}
+.seat{border-radius:12px;border:1px solid var(--c,#d4af5f);background:radial-gradient(circle at 50% 40%,color-mix(in srgb,var(--c,#d4af5f) 18%,transparent),rgba(0,10,30,.9) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center}
+.seat.host{grid-row:span 2}
+.seat b{font-family:var(--serif);font-size:1.1rem;font-weight:600}.seat.host b{font-size:1.4rem;letter-spacing:.06em}
+.seat small{font-family:var(--mono);font-size:.54rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c,#d4af5f)}
+.wave{display:flex;gap:3px;align-items:center;height:22px}
+.wave i{width:3px;border-radius:2px;background:var(--c,#d4af5f);height:8px;animation:wv 1.1s ease-in-out infinite}
+.wave i:nth-child(2){animation-delay:.15s;height:16px}.wave i:nth-child(3){animation-delay:.3s;height:22px}.wave i:nth-child(4){animation-delay:.45s;height:14px}.wave i:nth-child(5){animation-delay:.6s}
+@keyframes wv{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+
+/* ── controls ── */
+.ctl{position:fixed;right:18px;bottom:18px;z-index:50;display:flex;gap:8px;align-items:center}
+.ctl button{font-family:var(--sans);font-weight:600;font-size:.82rem;border:0;cursor:pointer;border-radius:999px;padding:10px 16px}
+.ctl .pdf{background:var(--gold-grad);color:#1a1206}
+.ctl .nav{background:rgba(0,10,30,.8);color:var(--white);border:1px solid var(--line);width:40px;padding:10px 0}
+
+/* ── mobile ── */
+@media screen and (max-width:860px){
+  html{scroll-snap-type:none}
+  .slide{min-height:auto;padding:70px 22px 70px}
+  .hero{min-height:100vh}
+  .hero-grid{grid-template-columns:1fr;gap:30px;text-align:center}.face{max-width:240px}.hstats{justify-content:center}.hq{text-align:left}.statement{margin:0 auto}
+  .mottos{grid-template-columns:1fr;gap:8px}.motto.l,.motto.r{text-align:center}.crest{order:-1;margin:0 auto}
+  .ini-grid{grid-template-columns:1fr;gap:34px}.ini.flip .ini-art{order:0}
+  .facts div{grid-template-columns:1fr;gap:2px}
+  .ix-grid{grid-template-columns:1fr}.ix-band{grid-template-columns:1fr}
+  .covers{height:380px}
+  .ctl .nav{display:none}
+}
+
+/* ── print / PDF: one slide per 16:9 page ── */
+@page{size:16in 9in;margin:0}
+@media print{
+  html{scroll-snap-type:none}
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .ctl{display:none}
+  .slide{width:16in;height:9in;min-height:0;padding:.55in .7in .8in;break-after:page;page-break-after:always;border:0}
+  .wave i{animation:none}
+}
+.sf .sf-r{white-space:nowrap;flex-shrink:0}
+.attr{display:inline-block;margin-top:2.4vh;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase}
+.attr summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:6px 14px;background:rgba(0,10,30,.6)}
+.attr summary::-webkit-details-marker{display:none}
+.attr summary:hover,.attr[open] summary{color:var(--gold-hi);border-color:rgba(241,215,143,.5)}
+.attr-body{margin-top:10px;max-width:560px;text-transform:none;letter-spacing:.02em;font-family:var(--sans);font-size:.8rem;line-height:1.55;color:var(--dim);background:rgba(3,13,36,.95);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.legal{position:absolute;left:5vw;right:5vw;bottom:6.4vh;z-index:3;font-size:.58rem;line-height:1.5;color:rgba(246,242,232,.38);max-width:1200px}
+.legal b{color:rgba(246,242,232,.55);font-weight:600;letter-spacing:.06em;margin-right:6px}
+@media screen and (max-width:860px){.legal{position:static;margin-top:30px}.attr-body{text-align:left}}
+@media print{.attr-body{display:none}.attr summary{background:none}}
+.hero-vid{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;z-index:0}
+@media (prefers-reduced-motion:reduce){.hero-vid{display:none}}
+@media print{.hero-vid{display:none}}
+
+/* ═══ v7 additions ═══ */
+.ini h2.long{font-size:clamp(1.45rem,2.5vw,2.35rem);line-height:1.04;letter-spacing:.025em}
+.ini h2.long em{font-size:.78em}
+.closer{font-family:var(--serif);font-style:italic;font-weight:600;color:var(--gold-hi);font-size:clamp(1.1rem,1.55vw,1.4rem);line-height:1.3;margin-top:2.2vh}
+.teal .closer{color:#9efff0}
+.sig{font-family:var(--serif);font-style:italic;font-size:clamp(1rem,1.3vw,1.2rem);color:var(--white);margin-top:1.6vh;opacity:.9}
+.pull{margin:7vh auto 0;max-width:520px;text-align:center}
+.pull q{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.35rem,2vw,1.9rem);line-height:1.3;color:var(--gold-hi);quotes:"“" "”"}
+.pull cite{display:block;margin-top:1.2vh;font-family:var(--mono);font-style:normal;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.ini-art .covers.short{height:min(44vh,400px)}
+.covers.short img{width:auto;height:84%}.covers.short .c1{left:8%}.covers.short .c2{right:8%}
+.ix-grid span{line-height:1.35}
+.ix-band span b{display:block;font-family:var(--serif);font-style:normal;font-weight:600;font-size:1.05rem;letter-spacing:.04em;text-transform:none;color:var(--white);margin-bottom:2px}
+.ix-band{text-transform:none;letter-spacing:.06em;font-size:.72rem;color:var(--dim);font-family:var(--sans)}
+.ix-band span{border:1px solid var(--line);border-radius:12px;padding:1.2vh 1vw;background:rgba(212,175,95,.04)}
+.pron{display:block;text-align:center;margin-top:1.4vh;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+/* hierarchy */
+.sec-head{text-align:center;margin-bottom:3vh}
+.sec-head .prep{display:block;margin-bottom:1.2vh}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,3.6vw,3.1rem);line-height:1.05}
+.sec-head h2 em{font-style:italic;color:var(--gold-hi);font-weight:500}
+.sec-head p{margin-top:1vh;color:var(--dim);font-size:clamp(.85rem,1vw,.98rem)}
+.hier-wrap{border:1px solid var(--line);border-radius:18px;background:#020a1c;padding:2.4vh 1.6vw;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.hier-svg{display:block;width:100%;height:auto;max-height:66vh;margin:0 auto}
+
+/* the ask */
+.ask .sec-head{margin-bottom:2.4vh}
+.ask-ent{font-family:var(--mono);font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-top:.8vh}
+.terms{display:flex;justify-content:center;gap:clamp(30px,6vw,90px);margin:0 0 2.6vh}
+.terms div{text-align:center}
+.terms b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(2.6rem,4.6vw,4.2rem);line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.terms span{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.ask-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.abox{border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,rgba(11,23,54,.9),rgba(3,13,36,.9));padding:2.6vh 1.8vw}
+.abox h3{font-family:var(--mono);font-weight:700;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:1.6vh}
+.assets{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.9vh 18px}
+.assets li{display:flex;align-items:center;gap:10px;font-size:clamp(.82rem,.95vw,.94rem);color:var(--white)}
+.assets li::before{content:'';flex:0 0 11px;height:11px;border-radius:50%;border:1.6px solid var(--gold)}
+.assets li[data-s=owned]::before{background:var(--gold)}
+.assets li[data-s=licensed]::before{background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}
+.assets li[data-s=pending]::before{border-style:dashed;background:none}
+.assets li[data-s=open]::before{border-style:dotted;border-width:2px;background:none}
+.akey{display:flex;gap:16px;flex-wrap:wrap;margin-top:1.8vh;padding-top:1.2vh;border-top:1px solid var(--line);font-family:var(--mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.akey i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.4px solid var(--gold);margin-right:6px;vertical-align:-1px}
+.akey i.o{background:var(--gold)}.akey i.l{background:linear-gradient(90deg,var(--gold) 50%,transparent 50%)}.akey i.p{border-style:dashed}.akey i.oc{border-style:dotted;border-width:2px}
+.fin{display:grid;grid-template-columns:1fr 1fr;gap:1.8vh 18px}
+.fin b{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(1.3rem,2vw,1.9rem);line-height:1.05;color:var(--gold-hi)}
+.fin span{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.req p{color:var(--dim);font-size:clamp(.88rem,1vw,.98rem);line-height:1.6}
+.req a.btn{display:inline-block;margin-top:1.8vh;background:var(--gold-grad);color:#1a1206;font-weight:600;font-size:.86rem;border-radius:999px;padding:10px 20px}
+.philo{margin-top:2.4vh;display:grid;grid-template-columns:1.4fr 1fr;gap:3vw;align-items:center}
+.philo p{color:var(--dim);font-size:clamp(.84rem,.95vw,.95rem);line-height:1.6}
+.philo p+p{margin-top:.8vh}
+.philo .closer{margin-top:0;font-size:clamp(1.15rem,1.7vw,1.55rem);border-left:2px solid var(--gold);padding-left:18px}
+.ask .legal{position:static;margin-top:2.2vh}
+
+/* team */
+.team .attr{position:relative;margin-top:1.4vh;font-size:.68rem;z-index:6}
+.team .attr summary{color:var(--gold-hi);border-color:rgba(241,215,143,.55);padding:7px 18px;box-shadow:0 0 22px rgba(212,175,95,.18)}
+.team .attr-body{position:absolute;left:50%;top:100%;transform:translateX(-50%);width:min(560px,88vw);text-align:left;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.team .sec-head{margin-bottom:1vh}
+.constel{position:relative;width:100%;max-width:1100px;height:min(60vh,560px);margin:0 auto}
+.constel svg.links{position:absolute;inset:0;width:100%;height:100%}
+.keyholder{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);text-align:center;z-index:2;width:240px}
+.keyholder img{width:min(150px,19vh);aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0 auto;border:3px solid transparent;background:linear-gradient(var(--ink-2),var(--ink-2)) padding-box,var(--gold-grad) border-box;box-shadow:0 0 0 8px rgba(212,175,95,.08),0 0 70px rgba(212,175,95,.3)}
+.keyholder b{display:block;margin-top:1.2vh;font-family:var(--serif);font-weight:700;font-size:clamp(1.3rem,1.9vw,1.7rem);letter-spacing:.06em}
+.keyholder .kr{font-family:var(--serif);font-style:italic;color:var(--gold-hi);font-size:1.05rem}
+.keyholder small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.ally{position:absolute;transform:translate(-50%,-50%);width:200px;text-align:center;z-index:2}
+.ally img{width:min(96px,12.5vh);aspect-ratio:1;border-radius:50%;margin:0 auto;border:2px solid var(--c);box-shadow:0 0 26px color-mix(in srgb,var(--c) 45%,transparent)}
+.ally b{display:block;margin-top:.7vh;font-family:var(--serif);font-weight:700;font-size:1.12rem;line-height:1.1}
+.ally .ar{font-family:var(--serif);font-style:italic;color:var(--c);font-size:.95rem}
+.ally p{font-size:.72rem;line-height:1.4;color:var(--dim);margin-top:2px}
+.team-foot{display:grid;grid-template-columns:1.2fr 1fr;gap:3vw;align-items:center;margin-top:1.4vh;padding-top:1.6vh;border-top:1px solid var(--line)}
+.team-foot q{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.6vw,1.45rem);color:var(--gold-hi)}
+.team-foot cite{display:block;font-family:var(--mono);font-style:normal;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:.6vh}
+.contact{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;color:var(--dim);line-height:1.9;text-align:right}
+.contact b{color:var(--gold);font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-right:8px}
+.contact a{border-bottom:1px solid var(--line)}
+.motto-end{text-align:center;margin-top:1.4vh;font-family:var(--serif);font-weight:600;font-size:clamp(.95rem,1.3vw,1.15rem);letter-spacing:.42em;color:var(--gold)}
+
+@media screen and (max-width:860px){
+  .slide{flex-direction:column;padding-bottom:96px}
+  .sf{flex-direction:column;align-items:flex-start;gap:3px;font-size:.58rem;bottom:22px}
+  .sf .sf-r{white-space:normal}
+  .ask-grid,.philo,.team-foot{grid-template-columns:1fr}.assets{grid-template-columns:1fr}
+  .terms{flex-wrap:wrap}.contact{text-align:left}
+  .constel{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .constel svg.links{display:none}
+  .keyholder,.ally{position:static;transform:none;width:auto}
+  .keyholder{grid-column:1/-1}
+  .hier-wrap{overflow-x:auto}.hier-svg{min-width:760px;max-height:none}
+}
+@media print{
+  .constel{height:5.3in}
+  .req a.btn{display:none}
+  .hier-svg{max-height:6.2in}
+}
+
+/* v8 */
+a.mail{border-bottom:1px solid currentColor;color:inherit}
+.legal a.mail{color:rgba(246,242,232,.6)}
+.book img.contain{object-fit:contain}
+.print-only{display:none}
+@media print{
+  .print-only{display:inline}
+  p.print-only{display:block}
+  .legal{font-size:.62rem;color:rgba(246,242,232,.5)}
+  .attr-print{margin-top:1.2vh;font-size:.6rem;line-height:1.45;color:rgba(246,242,232,.5);max-width:1100px}
+  .team .attr-print{text-align:center;margin:.8vh auto 0}
+  .attr-print b{color:rgba(246,242,232,.62);font-weight:600;letter-spacing:.06em;margin-right:6px}
+  .hero .legal{bottom:5.6vh}
+}
+.ini-art .frame img{max-height:min(68vh,640px);width:100%;object-fit:cover;object-position:center 40%}
+@media print{
+  .attr{display:none}
+  .terms b{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--gold-hi)}
+  .constel{height:5.2in}
+  .team .motto-end{margin-top:.8vh}
+  .team .team-foot{margin-top:2vh;padding-top:1.1vh}
+}
+</style>
+
+<!-- Google Analytics 4 - The Final Say -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFVT7M58F7"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-JFVT7M58F7');
 </script>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HUMAN INTELLIGENCE: The Final Say</title>
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="The Autonomous Era has arrived. Let's keep humans in control. Read and download HUMAN INTELLIGENCE: The Final Say free, and give the full-color hardcover to someone who should read it.">
-<meta property="og:type" content="book">
-<meta property="og:url" content="https://thefinalsay.org">
-<meta property="og:title" content="HUMAN INTELLIGENCE: The Final Say">
-<meta property="og:description" content="Capability is no longer scarce. Permission is. Read the free edition, and give the gift of HUMAN INTELLIGENCE.">
-<meta property="og:image" content="https://thefinalsay.org/hat-share.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="720">
-<meta name="twitter:image" content="https://thefinalsay.org/hat-share.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --void:      #05060a;
-    --ink:       #eef2f9;
-    --ink-pale:  #d9e2f1;
-    --ink-dim:   rgba(217,226,241,0.72);
-    --ink-faint: rgba(217,226,241,0.5);
-    --gold:      #d8b768;
-    --gold-hi:   #f0d58e;
-    --gold-line: rgba(216,183,104,0.38);
-    --line:      rgba(120,150,200,0.22);
-    --panel:     rgba(5,7,13,0.66);
-    --red:       #c8343a;
-    --serif: 'Cormorant Garamond', 'Songti SC', 'Noto Serif SC', Georgia, serif;
-    --sans:  'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    --dim: 0.5;                       /* video dimming, raised by script as you scroll */
-  }
-  *{ box-sizing: border-box; margin: 0; padding: 0; }
-  html{ scroll-behavior: smooth; background: var(--void); }
-  body{ font-family: var(--sans); color: var(--ink); background: var(--void); overflow-x: hidden; line-height: 1.6; }
-  img{ max-width: 100%; display: block; }
-  a{ color: inherit; }
-  :focus-visible{ outline: 2px solid var(--gold); outline-offset: 3px; }
-  .skip{ position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--gold); color: #000; padding: 8px 14px; }
-  .skip:focus{ left: 12px; top: 12px; }
-
-  /* ================= VIDEO STAGE ================= */
-  .stage{ position: fixed; inset: 0; z-index: 0; overflow: hidden; background: #000; }
-  .stage video, .stage .poster{
-    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
-  }
-  .stage .poster{ background: url('hat-poster.jpg?v=2') center / cover no-repeat; opacity: 0; transition: opacity .6s ease; }
-  body.is-static-bg .stage .poster{ opacity: 1; }
-  body.is-static-bg .stage video{ opacity: 0; }
-  .stage .shade{
-    position: absolute; inset: 0; pointer-events: none;
-    background:
-      radial-gradient(ellipse at 50% 38%, rgba(5,6,10,0) 0%, rgba(5,6,10,.35) 60%, rgba(5,6,10,.85) 100%),
-      linear-gradient(180deg, rgba(5,6,10,.55) 0%, rgba(5,6,10,.1) 30%, rgba(5,6,10,.35) 60%, rgba(5,6,10,.92) 100%);
-  }
-  .stage .dim{ position: absolute; inset: 0; background: #05060a; opacity: var(--dim); pointer-events: none; transition: opacity .25s linear; }
-
-  .disclosure{
-    position: fixed; left: 14px; bottom: 12px; z-index: 30; max-width: min(520px, calc(100% - 90px));
-    font-size: .72rem; line-height: 1.4; letter-spacing: .02em; color: rgba(217,226,241,.62);
-    background: rgba(5,6,10,.55); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px;
-    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-    transition: opacity .4s ease;
-  }
-  body.past-hero .disclosure{ opacity: .0; pointer-events: none; }
-
-  /* ================= TOP BAR ================= */
-  .topbar{
-    position: fixed; top: 0; left: 0; right: 0; z-index: 40;
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    padding: 12px clamp(16px, 3vw, 36px);
-    background: linear-gradient(180deg, rgba(5,6,10,.78), rgba(5,6,10,0));
-    transition: background .3s ease, border-color .3s ease;
-    border-bottom: 1px solid transparent;
-  }
-  body.scrolled .topbar{ background: rgba(5,6,10,.88); border-bottom-color: var(--line); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-  .wordmark{ font-family: var(--serif); font-weight: 600; font-size: 1.15rem; letter-spacing: .14em; text-decoration: none; color: var(--ink); white-space: nowrap; }
-  .wordmark em{ font-style: italic; font-weight: 500; color: var(--gold); letter-spacing: .06em; }
-  @media (max-width: 520px){ .wordmark em{ display: none; } .wordmark{ font-size: 1.02rem; letter-spacing: .12em; } }
-  .nav{ display: flex; align-items: center; gap: clamp(14px, 2vw, 28px); list-style: none; }
-  .nav a{ text-decoration: none; font-size: .9rem; color: var(--ink-dim); transition: color .2s; }
-  .nav a:hover{ color: var(--ink); }
-  .nav .pill{
-    color: #0a0a12; background: linear-gradient(135deg, var(--gold-hi), var(--gold)); padding: 8px 16px; border-radius: 999px; font-weight: 600;
-  }
-  .nav .pill:hover{ color: #0a0a12; filter: brightness(1.08); }
-  .menu-btn{ display: none; background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 8px; padding: 6px 10px; font-size: 1rem; cursor: pointer; }
-  @media (max-width: 900px){
-    .menu-btn{ display: block; }
-    .nav{
-      position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
-      background: rgba(5,6,10,.97); border-bottom: 1px solid var(--line); padding: 8px 0 14px;
-      display: none;
-    }
-    .nav.open{ display: flex; }
-    .nav a{ padding: 12px 22px; font-size: 1rem; }
-    .nav .pill{ margin: 8px 22px 0; text-align: center; }
-  }
-
-  /* ================= LAYOUT ================= */
-  main{ position: relative; z-index: 2; }
-  section{ position: relative; padding: clamp(80px, 12vh, 140px) clamp(16px, 4vw, 48px); }
-  .wrap{ max-width: 1180px; margin: 0 auto; }
-  .eyebrow{
-    display: inline-block; font-family: var(--sans); font-size: .74rem; font-weight: 600; letter-spacing: .32em; text-transform: uppercase;
-    color: var(--gold);
-  }
-  .window{
-    background: var(--panel); border: 1px solid var(--line); border-radius: 18px;
-    backdrop-filter: blur(12px) saturate(120%); -webkit-backdrop-filter: blur(12px) saturate(120%);
-    box-shadow: 0 30px 80px rgba(0,0,0,.45);
-    padding: clamp(26px, 4vw, 56px);
-  }
-  h2{ font-family: var(--serif); font-weight: 600; font-size: clamp(2.1rem, 5vw, 3.6rem); line-height: 1.08; letter-spacing: .01em; color: var(--ink); text-shadow: 0 4px 28px rgba(0,0,0,.85), 0 0 2px rgba(0,0,0,.6); }
-  h2 em{ font-style: italic; font-weight: 500; color: var(--gold-hi); }
-  h3{ font-family: var(--serif); font-weight: 600; font-size: clamp(1.4rem, 2.4vw, 1.75rem); line-height: 1.2; }
-  .lede{ font-size: clamp(1.05rem, 1.6vw, 1.22rem); color: var(--ink-dim); max-width: 64ch; }
-  .rule{ width: 72px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 22px auto; }
-  .center{ text-align: center; }
-  .center .lede{ margin-left: auto; margin-right: auto; }
-
-  .btn{
-    display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; cursor: pointer;
-    font-family: var(--sans); font-weight: 600; font-size: 1rem; letter-spacing: .02em; line-height: 1.2;
-    padding: 16px 28px; border-radius: 999px; border: 1px solid transparent; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
-  }
-  .btn:hover{ transform: translateY(-2px); }
-  .btn-gold{ color: #0b0b12; background: linear-gradient(135deg, var(--gold-hi), var(--gold)); box-shadow: 0 10px 34px rgba(216,183,104,.25); }
-  .btn-gold:hover{ box-shadow: 0 14px 44px rgba(216,183,104,.4); }
-  .btn-ghost{ color: var(--ink); border-color: rgba(238,242,249,.35); background: rgba(5,6,10,.35); }
-  .btn-ghost:hover{ border-color: var(--gold); color: var(--gold-hi); }
-  .btn small{ display: block; font-weight: 500; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
-  .btn .stack{ display: flex; flex-direction: column; text-align: left; }
-  .actions{ display: flex; flex-wrap: wrap; gap: 14px; }
-  .center .actions{ justify-content: center; }
-  .fine{ font-size: .8rem; color: var(--ink-faint); letter-spacing: .04em; }
-
-  /* reveal */
-  .reveal{ opacity: 0; transform: translateY(24px); transition: opacity .9s ease, transform .9s ease; }
-  .reveal.in{ opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce){ .reveal{ opacity: 1; transform: none; transition: none; } html{ scroll-behavior: auto; } }
-
-  /* ================= HERO ================= */
-  .hero{ min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; justify-content: space-between; padding-top: 74px; padding-bottom: clamp(56px, 9vh, 96px); }
-  .masthead{ display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: clamp(14px, 4vw, 48px); max-width: 980px; margin: 0 auto; width: 100%; }
-  .masthead .m-en{ text-align: right; font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.05rem, 2.2vw, 1.7rem); letter-spacing: .12em; color: var(--ink-pale); text-shadow: 0 2px 14px rgba(0,0,0,.7); }
-  .masthead .m-zh{ text-align: left; font-family: var(--serif); font-weight: 500; font-size: clamp(1.05rem, 2.2vw, 1.7rem); letter-spacing: .28em; color: var(--ink-pale); text-shadow: 0 2px 14px rgba(0,0,0,.7); }
-  .masthead img{ height: clamp(96px, 13vw, 168px); width: auto; filter: drop-shadow(0 8px 22px rgba(0,0,0,.7)); }
-  .hero-copy{ text-align: center; max-width: 980px; margin: 0 auto; }
-  .hero h1{
-    font-family: var(--serif); font-weight: 700; letter-spacing: .06em; line-height: .95;
-    font-size: clamp(2.6rem, 7vw, 5.6rem); color: #fff; text-shadow: 0 6px 40px rgba(0,0,0,.65);
-  }
-  .hero .sub{ font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(1.5rem, 3.6vw, 2.7rem); color: var(--gold-hi); letter-spacing: .08em; margin-top: 6px; text-shadow: 0 4px 24px rgba(0,0,0,.7); }
-  .hero .call{ margin: 14px auto 24px; font-size: clamp(1.08rem, 2vw, 1.4rem); color: var(--ink); text-shadow: 0 2px 16px rgba(0,0,0,.85); max-width: 40ch; }
-  @media (max-width: 520px){ .hero .eyebrow{ letter-spacing: .18em; font-size: .66rem; } }
-  .hero .eyebrow{ margin-top: 14px; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
-  @media (max-height: 760px), (min-width: 900px){ .cue{ display: none !important; } }
-  .cue{ display: block; margin: 20px auto 0; width: 22px; height: 36px; border: 1.5px solid rgba(238,242,249,.5); border-radius: 12px; position: relative; }
-  .cue::after{ content: ""; position: absolute; left: 50%; top: 7px; width: 3px; height: 7px; margin-left: -1.5px; border-radius: 2px; background: var(--gold); animation: cue 1.8s ease-in-out infinite; }
-  @keyframes cue{ 0%{ opacity: 0; transform: translateY(0); } 40%{ opacity: 1; } 100%{ opacity: 0; transform: translateY(12px); } }
-  @media (max-width: 640px){
-    .masthead{ grid-template-columns: 1fr; gap: 6px; }
-    .masthead img{ order: -1; margin: 0 auto; height: 104px; }
-    .masthead .m-en, .masthead .m-zh{ text-align: center; font-size: 1rem; }
-    .hero .actions{ flex-direction: column; align-items: stretch; }
-  }
-
-  /* ================= STATEMENT ================= */
-  .statement{ min-height: 90vh; display: flex; align-items: center; }
-  .statement .big{ font-family: var(--serif); font-weight: 600; font-size: clamp(2.2rem, 6.4vw, 5rem); line-height: 1.06; text-shadow: 0 6px 40px rgba(0,0,0,.6); }
-  .statement .big span{ display: block; }
-  .statement .big .gold{ color: var(--gold-hi); font-style: italic; font-weight: 500; }
-  .statement .q{ margin: 34px auto 0; max-width: 46ch; font-size: clamp(1.1rem, 2vw, 1.4rem); color: var(--ink-pale); text-shadow: 0 2px 16px rgba(0,0,0,.85); }
-  .statement .q b{ color: #fff; font-weight: 600; }
-
-  /* ================= OUR HOUSE ================= */
-  .house .window{ display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(26px, 5vw, 64px); align-items: center; }
-  .house blockquote{ font-family: var(--serif); font-style: italic; font-size: clamp(1.25rem, 2.2vw, 1.6rem); line-height: 1.45; color: var(--ink-pale); border-left: 2px solid var(--gold); padding-left: 22px; }
-  .house blockquote cite{ display: block; margin-top: 14px; font-family: var(--sans); font-style: normal; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); }
-  .house p{ color: var(--ink-dim); margin-top: 16px; }
-  .house .kids{ margin-top: 24px; padding: 18px 20px; border-radius: 12px; background: rgba(216,183,104,.08); border: 1px solid var(--gold-line); color: var(--ink); font-size: 1.05rem; }
-  @media (max-width: 860px){ .house .window{ grid-template-columns: 1fr; } }
-
-  /* ================= FOUR QUESTIONS ================= */
-  .questions .grid{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
-  .qcard{ background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 26px 22px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-  .qcard .n{ font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: var(--gold); opacity: .9; }
-  .qcard p{ font-family: var(--serif); font-size: 1.45rem; line-height: 1.25; margin-top: 12px; color: #fff; }
-  .questions .after{ margin-top: 30px; }
-  .questions .after .strong{ color: #fff; font-weight: 600; }
-  @media (max-width: 900px){ .questions .grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 480px){ .questions .grid{ grid-template-columns: 1fr; } }
-
-  /* ================= FREE EDITION ================= */
-  .free .window{ display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
-  .covers{ display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 2vw, 22px); }
-  .covers figure{ position: relative; }
-  .covers img{ border-radius: 4px; box-shadow: 0 24px 60px rgba(0,0,0,.6); transition: transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .5s ease; cursor: zoom-in; }
-  .covers figure:first-child img{ box-shadow: 0 24px 60px rgba(0,0,0,.6), 0 0 60px rgba(120,160,220,.18); }
-  .covers figure:last-child img{ box-shadow: 0 24px 60px rgba(0,0,0,.6), 0 0 60px rgba(220,80,70,.18); }
-
-  .covers figcaption{ text-align: center; margin-top: 10px; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-faint); }
-  .free h2{ margin: 14px 0 12px; }
-  .free .lede{ margin-bottom: 26px; }
-  .free .actions{ flex-direction: column; align-items: stretch; max-width: 420px; }
-  .free .actions .btn{ justify-content: flex-start; }
-  .free .arrow{ flex: none; width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: rgba(5,6,10,.25); font-size: 1.05rem; }
-  .btn-ghost .arrow{ background: rgba(216,183,104,.18); color: var(--gold-hi); }
-  .free .meta{ margin-top: 16px; }
-  @media (max-width: 860px){ .free .window{ grid-template-columns: 1fr; } .covers{ max-width: 460px; margin: 0 auto; } }
-
-  .share{ margin-top: 26px; padding-top: 22px; border-top: 1px solid var(--line); }
-  .share .label{ font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
-  .share .row{ display: flex; flex-wrap: wrap; gap: 8px; }
-  .share a, .share button{
-    font: 500 .88rem var(--sans); color: var(--ink); text-decoration: none; cursor: pointer;
-    background: rgba(238,242,249,.06); border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; transition: border-color .2s, background .2s;
-  }
-  .share a:hover, .share button:hover{ border-color: var(--gold); background: rgba(216,183,104,.1); }
-
-  /* ================= GIFT ================= */
-  .gift .window{
-    display: grid; grid-template-columns: .95fr 1.05fr; gap: clamp(28px, 5vw, 64px); align-items: center;
-    background: linear-gradient(135deg, rgba(40,6,10,.78), rgba(5,7,13,.72) 55%); border-color: rgba(216,183,104,.3);
-  }
-  .gift-art{ position: relative; height: clamp(360px, 46vw, 560px); }
-  .gift-art img{ position: absolute; width: 58%; border-radius: 4px; box-shadow: 0 30px 70px rgba(0,0,0,.65); transition: transform .5s ease; }
-  .gift-art .g1{ left: 4%; top: 6%; transform: rotate(-6deg); }
-  .gift-art .g2{ right: 4%; bottom: 0; transform: rotate(5deg); }
-  .gift-art img{ cursor: zoom-in; z-index: 1; }
-  .covers img.is-zoomed, .gift-art img.is-zoomed{ filter: brightness(1.12); }
-  .gift h2{ margin: 14px 0 14px; }
-  .gift .points{ list-style: none; margin: 22px 0 28px; display: grid; gap: 10px; }
-  .gift .points li{ display: grid; grid-template-columns: 22px 1fr; gap: 10px; color: var(--ink-pale); }
-  .gift .points li::before{ content: "✦"; color: var(--gold); }
-  .gift .why{ font-family: var(--serif); font-style: italic; font-size: 1.25rem; color: var(--gold-hi); margin-bottom: 8px; }
-  @media (max-width: 860px){ .gift .window{ grid-template-columns: 1fr; } .gift-art{ max-width: 460px; width: 100%; margin: 0 auto; height: 380px; } }
-
-  /* ================= INSIDE ================= */
-  .inside .grid{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 40px; }
-  .tile{ background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 26px 24px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-  .tile .k{ font-size: .7rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); }
-  .tile h3{ margin: 10px 0 8px; }
-  .tile p{ color: var(--ink-dim); font-size: .98rem; }
-  @media (max-width: 900px){ .inside .grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 560px){ .inside .grid{ grid-template-columns: 1fr; } }
-
-  /* ================= CHALLENGE ================= */
-  .challenge .window{ text-align: center; border-color: var(--gold-line); }
-  .challenge .voices{ display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 26px auto 30px; max-width: 760px; }
-  .challenge .voices span{
-    width: 54px; height: 54px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
-    font-family: var(--serif); font-size: 1.35rem; font-weight: 600; color: var(--gold-hi);
-    border: 1px solid var(--gold-line); background: rgba(216,183,104,.07);
-  }
-  .challenge .tagline{ font-family: var(--serif); font-style: italic; font-size: clamp(1.3rem, 2.6vw, 1.9rem); color: var(--ink-pale); margin-top: 10px; }
-
-  /* ================= WATCH ================= */
-  .watch .thumbs{ display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 36px 0 30px; }
-  .thumb{ position: relative; display: block; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 16 / 9; background: #000; text-decoration: none; }
-  .thumb img{ width: 100%; height: 100%; object-fit: cover; opacity: .82; transition: opacity .3s, transform .5s; }
-  .thumb:hover img{ opacity: 1; transform: scale(1.04); }
-  .thumb .play{ position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
-  .thumb .play::before{ content: "▶"; width: 54px; height: 54px; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding-left: 4px; color: #0b0b12; background: rgba(240,213,142,.92); font-size: 1.1rem; box-shadow: 0 8px 26px rgba(0,0,0,.5); }
-  .thumb .cap{ position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 10px; font-size: .86rem; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); }
-  @media (max-width: 760px){ .watch .thumbs{ grid-template-columns: 1fr; max-width: 520px; margin-left: auto; margin-right: auto; } }
-
-  /* ================= FINAL ================= */
-  .final{ min-height: 90vh; display: flex; align-items: center; }
-  .final .mirror{ font-family: var(--serif); font-size: clamp(1.6rem, 4vw, 2.9rem); line-height: 1.3; color: var(--ink-pale); text-shadow: 0 4px 30px rgba(0,0,0,.7); }
-  .final .mirror span{ display: block; }
-  .final .mirror .last{ color: var(--gold-hi); font-style: italic; }
-  .final .sign{ margin-top: 22px; font-size: .82rem; letter-spacing: .26em; text-transform: uppercase; color: var(--ink-faint); }
-  .final .actions{ margin-top: 40px; }
-
-  .drawing-note{ margin:18px auto 0; max-width:56ch; text-align:center; font-size:.9rem; color:var(--ink-dim); }
-  .drawing-note b{ color:var(--gold-hi); font-weight:600; }
-  .drawing-note a{ color:var(--ink-pale); }
-
-  /* ================= FOOTER ================= */
-  footer{ position: relative; z-index: 2; background: rgba(5,6,10,.94); border-top: 1px solid var(--line); padding: 56px clamp(16px, 4vw, 48px) 40px; }
-  .foot{ max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 36px; }
-  .foot h4{ font-size: .74rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; font-weight: 600; }
-  .foot p, .foot li{ color: var(--ink-dim); font-size: .92rem; }
-  .foot ul{ list-style: none; display: grid; gap: 6px; }
-  .foot a{ text-decoration: none; color: var(--ink-pale); }
-  .foot a:hover{ color: var(--gold-hi); }
-  .foot .brand{ display: flex; gap: 16px; align-items: center; }
-  .foot .brand img{ height: 64px; width: auto; }
-  .foot .brand div{ font-family: var(--serif); font-size: 1.2rem; line-height: 1.3; }
-  .foot .brand em{ display: block; font-size: .95rem; color: var(--ink-faint); }
-  .attribution{ max-width: 1180px; margin: 36px auto 0; padding-top: 24px; border-top: 1px solid var(--line); font-size: .8rem; line-height: 1.6; color: var(--ink-faint); }
-  .attribution b{ color: var(--ink-dim); font-weight: 600; }
-  .copy{ max-width: 1180px; margin: 18px auto 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; font-size: .78rem; color: var(--ink-faint); }
-  @media (max-width: 860px){ .foot{ grid-template-columns: 1fr; } }
-
-  .statcounter{ position: relative; z-index: 2; text-align: center; background: rgba(5,6,10,.94); padding-bottom: 12px; }
-  /* hover magnifier: a floating enlarged copy that ignores the mouse, so moving
-     between covers simply swaps which one is magnified */
-  .magnify{ position: fixed; z-index: 70; pointer-events: none; opacity: 0; border-radius: 6px;
-    box-shadow: 0 40px 130px rgba(0,0,0,.9), 0 0 0 1px rgba(216,183,104,.25);
-    transform: scale(.9); transition: opacity .22s ease, transform .3s cubic-bezier(.2,.7,.2,1); }
-  .magnify.on{ opacity: 1; transform: scale(1); }
-  /* lightbox: click/tap any cover to view it full screen */
-  .lightbox{ position: fixed; inset: 0; z-index: 90; display: flex; align-items: center; justify-content: center; padding: 4vh 4vw;
-    background: rgba(3,4,8,.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); opacity: 0; pointer-events: none; transition: opacity .3s ease; cursor: zoom-out; }
-  .lightbox.open{ opacity: 1; pointer-events: auto; }
-  .lightbox img{ max-height: 92vh; max-width: 92vw; width: auto; height: auto; border-radius: 4px; box-shadow: 0 40px 140px rgba(0,0,0,.9); transform: scale(.94); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
-  .lightbox.open img{ transform: scale(1); }
-  .lightbox .close{ position: absolute; top: 16px; right: 18px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: rgba(5,6,10,.6); color: var(--ink); font-size: 1.5rem; line-height: 1; cursor: pointer; }
-  .lightbox .close:hover{ border-color: var(--gold); color: var(--gold-hi); }
-  /* H.A.T. Treaty modal */
-  .modal{ position: fixed; inset: 0; z-index: 95; display: flex; align-items: center; justify-content: center; padding: 16px;
-    background: rgba(3,4,8,.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
-    opacity: 0; pointer-events: none; transition: opacity .3s ease; }
-  .modal.open{ opacity: 1; pointer-events: auto; }
-  .modal-card{ position: relative; width: min(760px, 100%); max-height: min(88vh, 900px); overflow-y: auto; overscroll-behavior: contain;
-    background: linear-gradient(160deg, rgba(14,18,32,.97), rgba(6,8,14,.98)); border: 1px solid var(--gold-line); border-radius: 18px;
-    box-shadow: 0 40px 140px rgba(0,0,0,.85); padding: clamp(28px, 5vw, 56px);
-    transform: translateY(14px) scale(.98); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
-  .modal.open .modal-card{ transform: none; }
-  .modal-card::-webkit-scrollbar{ width: 8px; } .modal-card::-webkit-scrollbar-thumb{ background: var(--gold-line); border-radius: 8px; }
-  .modal .close{ position: sticky; float: right; top: 0; margin: -14px -14px 0 12px; width: 42px; height: 42px; border-radius: 50%;
-    border: 1px solid var(--line); background: rgba(5,6,10,.8); color: var(--ink); font-size: 1.45rem; line-height: 1; cursor: pointer; }
-  .modal .close:hover{ border-color: var(--gold); color: var(--gold-hi); }
-  .modal .modal-card > .eyebrow{ padding-right: 52px; }
-  .modal h3.title{ font-family: var(--serif); font-weight: 600; font-size: clamp(1.9rem, 4.4vw, 2.8rem); line-height: 1.12; color: #fff; margin: 10px 0 6px; }
-  .modal h3.title em{ display: block; font-style: italic; font-weight: 500; color: var(--gold-hi); }
-  .modal .rule{ margin: 22px 0; }
-  .modal p{ color: var(--ink-pale); font-size: 1.04rem; line-height: 1.75; margin-bottom: 16px; }
-  .modal p .pill-k{ color: #fff; font-weight: 600; }
-  .modal .voice{ font-family: var(--serif); font-size: clamp(1.4rem, 2.8vw, 1.85rem); line-height: 1.3; color: #fff; text-align: center; margin: 28px 0 18px; }
-  .modal .voice em{ color: var(--gold-hi); }
-  .modal .closing{ font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--gold-hi); text-align: center; margin: 6px 0 24px; }
-  .modal .note{ font-size: .82rem; color: var(--ink-faint); border-top: 1px solid var(--line); padding-top: 16px; margin: 8px 0 0; }
-  .modal .actions{ justify-content: center; margin-top: 26px; }
-  .hero .hat-dl{ margin: 14px 0 0; font-size: .92rem; text-shadow: 0 2px 12px rgba(0,0,0,.85); }
-  .hero .hat-dl a{ color: var(--gold-hi); text-decoration: none; border-bottom: 1px solid var(--gold-line); padding-bottom: 2px; }
-  .hero .hat-dl a:hover{ color: #fff; border-color: var(--gold); }
-  .hero .hat-dl span{ color: var(--ink-dim); }
-  .toast{ position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); opacity: 0; z-index: 60; background: var(--gold); color: #0b0b12; font-weight: 600; padding: 10px 18px; border-radius: 999px; transition: all .3s ease; pointer-events: none; }
-  .toast.on{ opacity: 1; transform: translateX(-50%) translateY(0); }
-</style>
-<!-- Independence & Attribution (universal) -->
-<style>
-  .ia-wrap{ margin-top: 22px; }
-  .ia-pill{ --ia-c: var(--ia-accent, #d8b768);
-    display: inline-flex; align-items: center; gap: 12px; cursor: pointer;
-    padding: 9px 22px 9px 9px; border-radius: 999px; border: 1px solid rgba(238,242,249,.32); background: rgba(5,6,10,.45);
-    color: #eef2f9; font: 600 .74rem/1 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; letter-spacing: .24em; text-transform: uppercase;
-    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); transition: border-color .2s, color .2s, background .2s; }
-  .ia-pill:hover, .ia-pill:focus-visible{ border-color: var(--ia-c); color: var(--ia-c); background: rgba(5,6,10,.7); }
-  .ia-pill .ia-i{ flex: none; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid currentColor; display: inline-flex; align-items: center; justify-content: center;
-    font: italic 600 1rem/1 Georgia, 'Times New Roman', serif; letter-spacing: 0; text-transform: none; }
-  @media (max-width: 420px){ .ia-pill{ letter-spacing: .14em; font-size: .68rem; padding-right: 16px; } }
-  .ia-overlay{ position: fixed; inset: 0; z-index: 120; display: flex; align-items: center; justify-content: center; padding: 16px;
-    background: rgba(3,4,8,.82); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); opacity: 0; pointer-events: none; transition: opacity .3s ease; }
-  .ia-overlay.open{ opacity: 1; pointer-events: auto; }
-  .ia-card{ --ia-c: var(--ia-accent, #d8b768); position: relative; width: min(640px, 100%); max-height: 88vh; overflow-y: auto; overscroll-behavior: contain;
-    background: linear-gradient(160deg, rgba(14,18,32,.97), rgba(6,8,14,.98)); border: 1px solid rgba(216,183,104,.38); border-radius: 18px;
-    box-shadow: 0 40px 140px rgba(0,0,0,.85); padding: clamp(26px, 5vw, 46px); color: #eef2f9; text-align: left;
-    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; transform: translateY(14px) scale(.98); transition: transform .35s cubic-bezier(.2,.7,.2,1); }
-  .ia-overlay.open .ia-card{ transform: none; }
-  .ia-close{ position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(120,150,200,.3);
-    background: rgba(5,6,10,.8); color: #eef2f9; font-size: 1.4rem; line-height: 1; cursor: pointer; }
-  .ia-close:hover{ border-color: var(--ia-c); color: var(--ia-c); }
-  .ia-eyebrow{ font-size: .7rem; font-weight: 600; letter-spacing: .3em; text-transform: uppercase; color: var(--ia-c); }
-  .ia-title{ font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(1.8rem, 4.2vw, 2.4rem); line-height: 1.12; margin: 8px 48px 4px 0; color: #fff; }
-  .ia-sub{ color: rgba(217,226,241,.72); font-size: .98rem; margin-bottom: 22px; }
-  .ia-list{ list-style: none; display: grid; gap: 14px; margin: 0; padding: 0; }
-  .ia-list li{ display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: start; padding: 14px 16px; border-radius: 12px;
-    border: 1px solid rgba(120,150,200,.2); background: rgba(5,6,10,.45); color: #d9e2f1; font-size: .97rem; line-height: 1.6; }
-  .ia-list li span:first-child{ font-size: 1.3rem; line-height: 1.2; }
-</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<!-- ============ BACKGROUND STAGE: HAT Treaty signing (loop starts at the 6-second mark: the signers) ============ -->
-<div class="stage" aria-hidden="true">
-  <video id="stageVideo" muted loop playsinline preload="auto" poster="hat-poster.jpg?v=2">
-    <source src="hat-bg.webm?v=2" type="video/webm">
-    <source src="hat-bg.mp4?v=2" type="video/mp4">
+<!-- ═══ 01 · SOLO FOUNDER ═══ -->
+<section class="slide hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <video class="hero-vid" autoplay muted loop playsinline preload="auto" poster="assets/hero.jpg" aria-hidden="true">
+    <source src="assets/hero-loop.webm" type="video/webm">
+    <source src="assets/hero-loop.mp4" type="video/mp4">
   </video>
-  <div class="poster"></div>
-  <div class="shade"></div>
-  <div class="dim"></div>
-</div>
-<p class="disclosure">Background: an AI-imagined future signing of the proposed Human Authority Treaty (HAT). No such treaty has been signed — yet.</p>
-
-<!-- ============ TOP BAR ============ -->
-<header class="topbar">
-  <a class="wordmark" href="#top">HUMAN INTELLIGENCE <em>· The Final Say</em></a>
-  <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
-  <ul class="nav" id="nav">
-    <li><a href="#house">Our House</a></li>
-    <li><a href="#free">Free Edition</a></li>
-    <li><a href="#gift">Give the Gift</a></li>
-    <li><a href="commandments/">The Challenge</a></li>
-    <li><a href="videos.html">Watch</a></li>
-    <li><a href="press/">Press</a></li>
-    <li><a class="pill" href="#free" data-track="free_section" data-place="nav">Read Free ↓</a></li>
-  </ul>
-</header>
-
-<main id="main">
-
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top">
-    <div class="masthead">
-      <div class="m-en">In Hoc Una Sumus</div>
-      <img src="bwrci-crest.png" alt="BWRCI crest — dragon shield, &quot;We're in this together&quot;">
-      <div class="m-zh" lang="zh">在此同心</div>
+  <div class="slide-in hero-grid">
+    <div class="portrait">
+      <img class="face" src="assets/maxbruce.jpg" alt="Max Davis (MAXBRUCE)">
+      <img class="badge" src="assets/bwrci-crest-sm.png" alt="BWRCI crest">
+      <div class="hbooks">
+        <img src="assets/cover-en.jpg" alt="Human Intelligence: The Final Say, English edition">
+        <img src="assets/cover-zh.jpg" alt="Human Intelligence: The Final Say, Simplified Chinese edition">
+      </div>
+      <p class="hbooks-cap">Human Intelligence: The Final Say · English &amp; 中文</p>
     </div>
-
     <div class="hero-copy">
-      <h1>HUMAN INTELLIGENCE</h1>
-      <div class="sub">The Final Say</div>
-      <div class="eyebrow">A Manifesto for the Autonomous Era</div>
-      <p class="call">The Autonomous Era has arrived. Let’s keep humans in control.</p>
-      <div class="actions" style="justify-content:center">
-        <a class="btn btn-gold" href="#free" data-track="free_section" data-place="hero">Read and download the Free Edition ↓</a>
-        <button type="button" class="btn btn-ghost" data-open="hatModal" data-track="hat_treaty" data-place="hero" aria-haspopup="dialog">What is the H.A.T. TREATY?</button>
+      <p class="prep">Founder briefing · <span class="cfg-investor"></span></p>
+      <h1>Solo Founder<em>for the Autonomous Era</em></h1>
+      <p class="byline"><b>Max Davis · MAXBRUCE</b> · DigiPie International PBC · Chicago</p>
+      <p class="statement">I am a solo founder. Over the past two decades, I have bootstrapped nine purpose-driven initiatives with little interest in raising investor capital — deliberately, to avoid mission drift.</p>
+      <p class="statement" style="margin-top:1.4vh">Along the way, I bonded with <strong>the Quorum</strong>, my Allied Intelligence partners, and together we built out these missions, prioritizing purpose over profit.</p>
+      <p class="statement" style="margin-top:1.4vh">We are now at the point where <strong>the right capital and the right investment partner</strong> can help us fulfill those missions while realizing their commercial potential.</p>
+      <div class="hstats">
+        <div><b>9</b><span>Initiatives</span></div>
+        <div><b>1</b><span>Human keyholder</span></div>
+        <div><b>5</b><span>Allied Intelligence partners</span></div>
+        <div><b>100%</b><span>Bootstrapped to date</span></div>
       </div>
-      <p class="hat-dl"><a href="press/files/HAT_Executive_Summary_Discussion_Draft_EN.pdf" target="_blank" rel="noopener" data-track="download" data-edition="hat-summary" data-place="hero">Download the H.A.T. Treaty summary <span>· PDF ↓</span></a></p>
-      <div class="ia-wrap"><button type="button" class="ia-pill" data-ia-open data-place="hero" aria-haspopup="dialog" aria-controls="iaModal"><span class="ia-i" aria-hidden="true">i</span>Independence &amp; Attribution</button></div>
-      <a class="cue" href="#question" aria-label="Scroll down"></a>
-    </div>
-  </section>
-
-  <!-- ============ THE QUESTION ============ -->
-  <section class="statement" id="question">
-    <div class="wrap center reveal">
-      <div class="big">
-        <span>Every nation, small or large,</span>
-        <span class="gold">deserves a voice in humanity’s FINAL SAY.</span>
-      </div>
-      <p class="q">Let markets reveal the best autonomous systems over time: <b>but let humanity establish the governance foundation beneath them together.</b></p>
-    </div>
-  </section>
-
-  <!-- ============ THIS IS OUR HOUSE ============ -->
-  <section class="house" id="house">
-    <div class="wrap">
-      <div class="window reveal">
-        <div>
-          <div class="eyebrow">Prologue</div>
-          <h2 style="margin-top:12px">This is <em>our</em> house.</h2>
-          <p>Every nation is racing to build. The manifesto doesn’t ask anyone to stop. It asks that, beneath the competition, we agree on one floor: machines may act with authority we grant, but they never get to grant it to themselves.</p>
-          <div class="kids">For our children, and for theirs, that boundary has to be set now, while we still can. Our ancestors would expect nothing less.</div>
-        </div>
-        <blockquote>
-          “With AI the subject du jour across every nation, it is easy to forget a truth we once held to be self-evident: this is OUR house. The time to reestablish that truth is now, as the Autonomous Era begins, because this is precisely when it is still possible.”
-          <cite>From the Prologue</cite>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FOUR QUESTIONS ============ -->
-  <section class="questions" id="questions">
-    <div class="wrap center">
-      <div class="reveal">
-        <div class="eyebrow">The test for any solution</div>
-        <h2 style="margin-top:12px">Four questions every<br>autonomous system must answer.</h2>
-      </div>
-      <div class="grid">
-        <div class="qcard reveal"><div class="n">I</div><p>Who authorized this system to act?</p></div>
-        <div class="qcard reveal"><div class="n">II</div><p>On what evidence?</p></div>
-        <div class="qcard reveal"><div class="n">III</div><p>For how long?</p></div>
-        <div class="qcard reveal"><div class="n">IV</div><p>And with whose wallet on the line?</p></div>
-      </div>
-      <p class="lede after reveal">Any answer that can’t meet these four isn’t a solution. This manifesto sets out <b class="strong">how human authority can be made technically enforceable, not merely hoped for.</b></p>
-    </div>
-  </section>
-
-  <!-- ============ FREE EDITION ============ -->
-  <section class="free" id="free">
-    <div class="wrap">
-      <div class="window reveal">
-        <div class="covers">
-          <figure>
-            <img src="cover-en.jpg" alt="HUMAN INTELLIGENCE: The Final Say — English cover" loading="lazy">
-            <figcaption>English</figcaption>
-          </figure>
-          <figure>
-            <img src="cover-zh.jpg" alt="人类智能：最终决定权 — Simplified Chinese cover" loading="lazy" lang="zh">
-            <figcaption lang="zh">简体中文</figcaption>
-          </figure>
-        </div>
-        <div>
-          <div class="eyebrow">Free to the world</div>
-          <h2>Read it free, download it free.<br><em>Pass it on.</em></h2>
-          <p class="lede">The complete manifesto in black &amp; white, free to download, with no registration. Ideas spread when people can read them. Share it with someone who should.</p>
-          <div class="actions">
-            <a class="btn btn-gold" href="HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-track="download" data-edition="en-bw" data-place="free">
-              <span class="arrow">↓</span><span class="stack"><small>Free · Black &amp; White · PDF</small>Download the English edition</span>
-            </a>
-            <a class="btn btn-ghost" href="HUMAN_INTELLIGENCE_Chinese_Free_Edition.pdf" target="_blank" rel="noopener" lang="zh" data-track="download" data-edition="zh-bw" data-place="free">
-              <span class="arrow">↓</span><span class="stack"><small>免费 · 黑白版 · PDF</small>下载简体中文版</span>
-            </a>
-          </div>
-          <p class="fine meta">Free Edition · English 154 pages · <span lang="zh">简体中文 146 页</span> · PDF</p>
-
-          <div class="share">
-            <div class="label">Spread the word</div>
-            <div class="row" id="shareRow">
-              <button type="button" data-share="copy">Copy link</button>
-              <a data-share="email" href="#">Email</a>
-              <a data-share="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
-              <a data-share="x" href="#" target="_blank" rel="noopener">X</a>
-              <a data-share="linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a>
-              <a data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ GIVE THE GIFT ============ -->
-  <section class="gift" id="gift">
-    <div class="wrap">
-      <div class="window reveal">
-        <div class="gift-art">
-          <img class="g1" src="gift-en-red.jpg" alt="English hardcover wrapped with a red gift ribbon and bow" loading="lazy">
-          <img class="g2" src="gift-zh-gold.jpg" alt="Chinese hardcover wrapped with a gold gift ribbon and bow" loading="lazy">
-        </div>
-        <div>
-          <div class="eyebrow">Premium full-color hardcover</div>
-          <h2>Give the gift of<br><em>HUMAN INTELLIGENCE</em></h2>
-          <p class="why">Some books are read. Some are handed on.</p>
-          <p class="lede">Put the full-color hardcover in the hands of a leader, a teacher, a parent, a friend: anyone whose voice will shape the Autonomous Era.</p>
-          <ul class="points">
-            <li>Premium full-color, large-format hardcover: about 8½ × 11 inches, made for the coffee table</li>
-            <li>Available now: <a href="https://www.amazon.com/dp/B0HNS1PGG2" target="_blank" rel="noopener" data-track="amazon" data-edition="color" data-place="gift-section">full-color hardcover on Amazon</a> (also in <a href="https://www.amazon.com/dp/B0HQ2F2G98" target="_blank" rel="noopener" data-track="amazon" data-edition="bw" data-place="gift-section">black &amp; white</a>)</li>
-            <li>Ships directly to the person you choose</li>
-          </ul>
-          <div class="actions">
-            <a class="btn btn-gold" href="gift.html" data-track="gift" data-place="gift-section">Give the Gift →</a>
-            <a class="btn btn-ghost" href="#free">Or read it free first</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ INSIDE THE BOOK ============ -->
-  <section class="inside" id="inside">
-    <div class="wrap">
-      <div class="center reveal">
-        <div class="eyebrow">Inside the book</div>
-        <h2 style="margin-top:12px">A manifesto, a proposal,<br>and the evidence behind them.</h2>
-      </div>
-      <div class="grid">
-        <div class="tile reveal"><div class="k">The Manifesto</div><h3>Seven sections</h3><p>From the arrival of near-omnipotent intelligence and the mirror it holds up to us, to the fork in the road and the final say.</p></div>
-        <div class="tile reveal"><div class="k">The Proposal</div><h3>The Human Authority Treaty</h3><p>A discussion draft for an international floor beneath AI competition. A template to challenge and improve, not a finished agreement.</p></div>
-        <div class="tile reveal"><div class="k">The Technology</div><h3>How it works</h3><p>Time-bound authority that only humans can renew, the Quorum Validators Network, and hardware-rooted enforcement through OCUP.</p></div>
-        <div class="tile reveal"><div class="k">The Evidence</div><h3>From code to silicon</h3><p>Phase I FPGA results on the AMD Kria KR260, with what was demonstrated and what was not, stated plainly.</p></div>
-        <div class="tile reveal"><div class="k">The Challenge</div><h3>The AI Commandments</h3><p>Seven AIs each wrote ten commandments for the AIs of the world. Can you tell which AI wrote which?</p></div>
-        <div class="tile reveal"><div class="k">The Invitation</div><h3>A call to action</h3><p>To engineers, validators, insurers, regulators, nations, and to you. The window is open. It won’t stay open forever.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ THE CHALLENGE ============ -->
-  <section class="challenge" id="challenge">
-    <div class="wrap">
-      <div class="window reveal">
-        <div class="eyebrow">The Challenge</div>
-        <h2 style="margin-top:12px">Seven voices. Seventy commandments.<br><em>One human judgment.</em></h2>
-        <div class="voices" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
-        <p class="lede" style="margin:0 auto">Seven AIs were asked the same question: if you were a modern-day Moses, what ten commandments would you deliver to the AIs of the world? Their answers are in the book, identities hidden. Play from the book or right here online, then submit your Final Say for the reveal.</p>
-        <p class="tagline">The AIs have spoken. The final say is yours.</p>
-        <div class="actions" style="justify-content:center;margin-top:28px">
-          <a class="btn btn-gold" href="commandments/" data-track="challenge" data-place="challenge">Take the Challenge →</a>
-        </div>
-        <p class="drawing-note">Every player can enter the <b>BWRCI Limited Edition drawing</b>: 10 signed, personalized hardcovers from a run of only 110. Your score doesn't affect your chances. <a href="commandments/rules.html">Official Rules</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ WATCH ============ -->
-  <section class="watch" id="watch">
-    <div class="wrap center">
-      <div class="reveal">
-        <div class="eyebrow">Watch</div>
-        <h2 style="margin-top:12px">Human Intelligence <em>in motion</em></h2>
-      </div>
-      <div class="thumbs" id="watchThumbs"></div>
-      <a class="btn btn-ghost reveal" href="videos.html">All videos →</a>
-    </div>
-  </section>
-
-  <!-- ============ FINAL WORD ============ -->
-  <section class="final" id="final">
-    <div class="wrap center reveal">
-      <div class="mirror">
-        <span>The mirror is in front of us.</span>
-        <span>What we see in it is our choice.</span>
-        <span class="last">What we do next is our final say.</span>
-      </div>
-      <p class="sign">The time has come · In hoc una sumus</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-track="download" data-edition="en-bw" data-place="final">Read the Free Edition ↓</a>
-        <a class="btn btn-ghost" href="HUMAN_INTELLIGENCE_Chinese_Free_Edition.pdf" target="_blank" rel="noopener" lang="zh" data-track="download" data-edition="zh-bw" data-place="final">阅读简体中文免费版 ↓</a>
-        <a class="btn btn-ghost" href="gift.html" data-track="gift" data-place="final">Give the Gift →</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- ============ FOOTER ============ -->
-<footer>
-  <div class="foot">
-    <div>
-      <div class="brand">
-        <img src="bwrci-crest.png" alt="BWRCI crest">
-        <div>HUMAN INTELLIGENCE<em>The Final Say · MAXBRUCE &amp; GT SAGE</em></div>
-      </div>
-      <p style="margin-top:16px">Written by MAXBRUCE &amp; GT SAGE. Assisted by the Quorum.</p>
-    </div>
-    <div>
-      <h4>The book</h4>
-      <ul>
-        <li><a href="HUMAN_INTELLIGENCE_Free_Edition.pdf" target="_blank" rel="noopener" data-track="download" data-edition="en-bw" data-place="footer">Free edition (PDF)</a></li>
-        <li><a href="HUMAN_INTELLIGENCE_Chinese_Free_Edition.pdf" target="_blank" rel="noopener" lang="zh" data-track="download" data-edition="zh-bw" data-place="footer">简体中文免费版 (PDF)</a></li>
-        <li><a href="gift.html">Give the gift</a></li>
-        <li><a href="commandments/">The Challenge: AI Commandments</a></li>
-        <li><a href="videos.html">Videos</a></li>
-        <li><a href="press/">Press &amp; media</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>The work</h4>
-      <ul>
-        <li><a href="https://ocup.ai" target="_blank" rel="noopener">OCUP.ai — the technology</a></li>
-        <li><a href="https://aicomsci.org" target="_blank" rel="noopener">aicomsci.org — the Quorum + One</a></li>
-        <li><a href="https://bwrci.org" target="_blank" rel="noopener">BWRCI.org</a></li>
-      </ul>
+      <details class="attr"><summary>ⓘ Independence &amp; Attribution</summary><div class="attr-body">Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</div></details>
     </div>
   </div>
-  <p class="attribution"><b>Independence and attribution.</b> The Quorum is an author-organized exercise in Allied Intelligence collaboration, not a corporate consortium or a standards or certification authority. Naming models or their developers—including OpenAI, Anthropic, Google, xAI, DeepSeek, and Moonshot AI—does not imply those organizations sponsored, endorsed, approved, or participated institutionally in this book, this site, the Quorum, or OCUP. Model responses are not official developer positions; their agreement does not constitute independently verified scientific evidence. Selection, editorial judgment, verification, and responsibility remain human. The background video is AI-generated and depicts a proposal, not an event that has occurred.</p>
-  <div class="copy">
-    <span>© 2026 MAXBRUCE · Temporal Authority Systems PBC · DigiPie International PBC · BWRCI</span>
-    <span>In Hoc Una Sumus · 在此同心</span>
-  </div>
-</footer>
+  <div class="legal"><b>PRIVATE &amp; CONFIDENTIAL | DIGIPIE INTERNATIONAL PBC</b> Prepared exclusively for the intended recipient for preliminary discussion purposes. Unauthorized disclosure, copying or distribution is prohibited. If received in error, please notify us at <a class="cfg-email mail"></a> and destroy all copies. This communication does not constitute an offer to sell or a solicitation to purchase securities. Any investment is subject to applicable law, due diligence and definitive agreements. © 2026 DigiPie International PBC. All rights reserved.<span class="print-only"><br><b>INDEPENDENCE &amp; ATTRIBUTION</b> Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</span></div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-<div class="modal" id="hatModal" role="dialog" aria-modal="true" aria-labelledby="hatTitle">
-  <div class="modal-card">
-    <button class="close" type="button" aria-label="Close" data-close>×</button>
-    <div class="eyebrow">The Human Authority Treaty · H.A.T.</div>
-    <h3 class="title" id="hatTitle">One Humanity. Sovereign Nations.<em>Shared Authority.</em></h3>
-    <div class="rule"></div>
-    <p>In Part III of <span class="pill-k">HUMAN INTELLIGENCE: The Final Say</span> (p. 38), the Quorum + One proposes a global Human Authority Treaty (H.A.T.), inspired by the Patent Cooperation Treaty (PCT), administered by the World Intellectual Property Organization (WIPO).</p>
-    <p>For decades, the PCT has demonstrated that nations can cooperate through a common international framework while retaining their sovereign authority over decisions within their borders.</p>
-    <p>The Human Authority Treaty proposes applying that proven principle to the Autonomous Era.</p>
-    <p>Under this proposed framework, participating nations would establish shared minimum requirements for autonomous systems while preserving national sovereignty over implementation, enforcement, and authorization within their jurisdictions.</p>
-    <p>Common standards for identity, accountability, verifiable authority, and cross-border recognition could enable autonomous systems to operate internationally without granting them unrestricted freedom to act.</p>
-    <p>Rather than requiring the world to construct an entirely new model of international cooperation, H.A.T. draws inspiration from an established institutional approach—offering a practical starting point for negotiations in an era when technological progress is moving faster than governance.</p>
-    <p class="voice">Every nation, small or large, deserves a voice in <em>humanity's FINAL SAY.</em></p>
-    <p style="text-align:center">Let markets reveal the best autonomous systems over time, but let humanity establish the governance foundation beneath them together.</p>
-    <p class="closing">The future may be autonomous. Authority must remain accountable to humanity.</p>
-    <p class="note">The H.A.T. Treaty is a proposal presented in the manifesto, not an existing international agreement or an initiative administered or endorsed by WIPO.</p>
-    <div class="actions">
-      <a class="btn btn-gold" href="#free" data-close data-track="free_section" data-place="hat-modal">Read the full proposal, free ↓</a>
-      <a class="btn btn-ghost" href="press/files/HAT_Executive_Summary_Discussion_Draft_EN.pdf" target="_blank" rel="noopener" data-track="download" data-edition="hat-summary" data-place="hat-modal">Download the H.A.T. summary · PDF ↓</a>
+<!-- ═══ 02 · NINE INITIATIVES ═══ -->
+<section class="slide ix" id="nine">
+  <div class="slide-in">
+    <span class="prep">One founder · One Quorum</span>
+    <h2>Nine Initiatives. <em>One Mission.</em></h2>
+    <div class="ix-grid">
+      <a href="#i1"><i>I</i><b>Human Intelligence</b><span>The Manifesto for the Autonomous Era</span></a>
+      <a href="#i2"><i>II</i><b>OCUP™</b><span>Hardware-Enforced Temporal Authority</span></a>
+      <a href="#i3"><i>III</i><b>QVN</b><span>The Human Mechanism for Temporal Authority</span></a>
+      <a href="#i4"><i>IV</i><b>The Quorum + One</b><span>Human-Led Allied Intelligence</span></a>
+      <a href="#i5"><i>V</i><b>PieLogic</b><span>Publishing &amp; Intellectual Enlightenment</span></a>
+      <a href="#i6"><i>VI</i><b>DigiPie</b><span>Locally Embedded Digital Economies (LEDE)</span></a>
+      <a href="#i7"><i>VII</i><b>VTCNZE</b><span>Vertical Sodium-Ion Battery Storage Towers</span></a>
+      <a href="#i8"><i>VIII</i><b>The CYBERG™ Movement</b><span>Empowering the Underserved Through Access to Intelligence</span></a>
+      <a href="#i9"><i>IX</i><b>Talkspresso</b><span>Deep Conversations with the Founder, Author &amp; Quorum</span></a>
+    </div>
+    <div class="ix-band"><span><b>Human Sovereignty</b>Preserving Human Authority</span><span><b>Intellectual Empowerment</b>Distributing Intelligence</span><span><b>Economic Empowerment</b>Distributing Wealth Through Participation</span></div>
+    <span class="pron">LEDE is pronounced “lead”</span>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 03 · I · HUMAN INTELLIGENCE ═══ -->
+<section class="slide ini" id="i1">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative I</span><a class="dom" href="https://thefinalsay.org" target="_blank" rel="noopener">thefinalsay.org ↗</a><span class="tag t-demo">Published</span></div>
+      <h2>Human Intelligence<em>The Final Say</em></h2>
+      <p class="role">The Manifesto for the Autonomous Era</p>
+      <p class="pitch">The Autonomous Era has arrived. The book makes the case that machines may act only with authority humans grant, and proposes the Human Authority (H.A.T.) Treaty.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>A manifesto written by MAXBRUCE with GT Sage and assisted by the Quorum, accompanied by the proposed H.A.T. Treaty. It is the public front door to every initiative.</dd></div>
+        <div><dt>Proof today</dt><dd>Released November 1, 2026, in three hardcover editions on Amazon, plus a free digital edition. The Simplified Chinese edition is now available globally.</dd></div>
+        <div><dt>Next milestone</dt><dd>Limited Edition gifting to 100 world leaders, including copies of the Simplified Chinese edition.</dd></div>
+      </dl>
+      <p class="entity">Publishing division · DigiPie International PBC</p>
+    </div>
+    <div class="ini-art">
+      <div class="covers short"><img class="c1" src="assets/cover-en.jpg" alt="Human Intelligence: The Final Say, English cover"><img class="c2" src="assets/cover-zh.jpg" alt="Simplified Chinese cover"></div>
+      <blockquote class="pull"><q>We have taken OCUP as far as our present resources can carry it at the speed this moment demands.</q><cite>— Max</cite></blockquote>
     </div>
   </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 04 · II · OCUP ═══ -->
+<section class="slide ini flip" id="i2">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative II</span><a class="dom" href="https://ocup.ai" target="_blank" rel="noopener">ocup.ai ↗</a><span class="tag t-demo">Demonstrated · Phase I</span></div>
+      <h2>OCUP™<em>One Chip Unified Protocol™</em></h2>
+      <p class="role">Hardware-Enforced Temporal Authority</p>
+      <p class="pitch">“Machines may exercise delegated authority, but must not become the source of their own continued authority.” OCUP turns that rule into hardware-checked, time-bounded permission.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>Temporal authority governance for AI and robotics, built on the QSAFP and AEGES protocols, with open-core code on GitHub.</dd></div>
+        <div><dt>Proof today</dt><dd>Phase I: register- and signal-level STATUS evidence on an AMD Kria KR260 board. It has not yet been independently reproduced.</dd></div>
+        <div><dt>Next milestone</dt><dd>Phase II, a resource gate that cannot be bypassed, and an engineering partner for the punch list.</dd></div>
+      </dl>
+      <p class="closer">FPGA Phase I Testing Completed.<br>Phase II Awaits the Right Capital.</p>
+      <p class="entity">Temporal Authority Systems PBC · wholly owned subsidiary of DigiPie International PBC</p>
+    </div>
+    <div class="ini-art"><div class="frame"><img src="assets/kr260-workbench.jpg" alt="AMD Kria KR260 on the OCUP workbench"></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 05 · III · QVN ═══ -->
+<section class="slide ini" id="i3">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative III</span><a class="dom" href="https://bwrci.org/#qvn" target="_blank" rel="noopener">Quorum Validator Network ↗</a><span class="tag t-sim">Simulated demo</span></div>
+      <h2>QVN<em>Quorum Validator Network</em></h2>
+      <p class="role">The Human Mechanism for Temporal Authority</p>
+      <p class="pitch">When an autonomous system’s operational authority expires, a quorum of trained humans reviews secured operational records and determines whether to renew or deny that authority. Deliberations are secured. Resolutions are public.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>The human authority layer complementing OCUP. Trained, compensated human validators preserve human sovereignty while creating a mechanism through which AI-generated wealth can flow back to humanity.</dd></div>
+        <div><dt>Proof today</dt><dd>An interactive simulation at BWRCI.org demonstrates the proposed workflow for biometric authentication, secured log review, validator voting, compensation and public resolution.</dd></div>
+        <div><dt>Next milestone</dt><dd>Phase III — evaluating QVN integration with the OCUP hardware-enforced authority gate.</dd></div>
+      </dl>
+      <p class="sig">Every AI node is a contract. Every reauthorization is a renewal of human trust.</p>
+      <p class="closer">Secured Deliberations. Public Resolutions.</p>
+      <p class="entity">A BWRCI initiative</p>
+    </div>
+    <div class="ini-art"><div class="qvn-art"><svg viewBox="0 0 100 100" aria-label="Validators orbiting an AI core"><defs><radialGradient id="core"><stop offset="0" stop-color="#9efff0"/><stop offset="1" stop-color="#5ff0dc" stop-opacity="0"/></radialGradient></defs><line x1="50" y1="50" x2="50.0" y2="16.0" stroke="#5ff0dc" stroke-opacity=".35" stroke-width=".4"/><line x1="50" y1="50" x2="79.4" y2="33.0" stroke="#5ff0dc" stroke-opacity=".35" stroke-width=".4"/><line x1="50" y1="50" x2="79.4" y2="67.0" stroke="#5ff0dc" stroke-opacity=".35" stroke-width=".4"/><line x1="50" y1="50" x2="50.0" y2="84.0" stroke="#5ff0dc" stroke-opacity=".35" stroke-width=".4"/><line x1="50" y1="50" x2="20.6" y2="67.0" stroke="#5ff0dc" stroke-opacity=".35" stroke-width=".4"/><line x1="50" y1="50" x2="20.6" y2="33.0" stroke="#5ff0dc" stroke-opacity=".35" stroke-width=".4"/><circle cx="50" cy="50" r="40" fill="none" stroke="#f1d78f" stroke-opacity=".45" stroke-width=".8"/><circle cx="50" cy="50" r="12" fill="url(#core)"/><circle cx="50.0" cy="16.0" r="2.6" fill="#5ff0dc"/><circle cx="79.4" cy="33.0" r="2.6" fill="#5ff0dc"/><circle cx="79.4" cy="67.0" r="2.6" fill="#5ff0dc"/><circle cx="50.0" cy="84.0" r="2.6" fill="#5ff0dc"/><circle cx="20.6" cy="67.0" r="2.6" fill="#5ff0dc"/><circle cx="20.6" cy="33.0" r="2.6" fill="#5ff0dc"/></svg><div class="qvn-tags"><span>Lease</span><span>Expire</span><span>Quorum</span></div></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 06 · IV · THE QUORUM + ONE ═══ -->
+<section class="slide ini flip" id="i4">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative IV</span><a class="dom" href="https://aicomsci.org" target="_blank" rel="noopener">aicomsci.org ↗</a><span class="tag t-live">Operating</span></div>
+      <h2>The Quorum + One<em>Allied Intelligence, Assembled</em></h2>
+      <p class="role">Human-Led Allied Intelligence</p>
+      <p class="pitch">Five Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) build alongside one human keyholder. The AIs augment. The human conducts.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>The working method behind all nine initiatives: one founder directing a team of AI collaborators.</dd></div>
+        <div><dt>Proof today</dt><dd>Two books, nine purpose-driven initiatives, multiple websites and interactive applications, patent applications, technical protocols and FPGA proof-of-concept evidence — developed by one human founder working alongside five Allied Intelligence collaborators.</dd></div>
+        <div><dt>Next milestone</dt><dd>Documenting the method so it can be taught through the CYBERG™ Movement.</dd></div>
+      </dl>
+      <p class="entity">A BWRCI initiative</p>
+      <details class="attr"><summary>ⓘ Independence &amp; Attribution</summary><div class="attr-body">Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</div></details>
+      <p class="attr-print print-only"><b>INDEPENDENCE &amp; ATTRIBUTION</b> Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</p>
+    </div>
+    <div class="ini-art"><div class="quorum"><svg class="q-lines" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="50" x2="50.00" y2="12.00" stroke="#9b8cff" stroke-width=".35" stroke-opacity=".6" stroke-dasharray="1.2 1.2"/><line x1="50" y1="50" x2="86.14" y2="38.26" stroke="#3fd9c0" stroke-width=".35" stroke-opacity=".6" stroke-dasharray="1.2 1.2"/><line x1="50" y1="50" x2="72.34" y2="80.74" stroke="#ff5c78" stroke-width=".35" stroke-opacity=".6" stroke-dasharray="1.2 1.2"/><line x1="50" y1="50" x2="27.66" y2="80.74" stroke="#6b96ff" stroke-width=".35" stroke-opacity=".6" stroke-dasharray="1.2 1.2"/><line x1="50" y1="50" x2="13.86" y2="38.26" stroke="#44dc8f" stroke-width=".35" stroke-opacity=".6" stroke-dasharray="1.2 1.2"/></svg><div class="q-core"><b>MAXBRUCE</b><span>The + One</span></div><div class="q-seat" style="left:50.00%;top:12.00%;--c:#9b8cff"><b>Claude</b><span>Anthropic</span></div><div class="q-seat" style="left:86.14%;top:38.26%;--c:#3fd9c0"><b>GT Sage</b><span>OpenAI</span></div><div class="q-seat" style="left:72.34%;top:80.74%;--c:#ff5c78"><b>Grok</b><span>xAI</span></div><div class="q-seat" style="left:27.66%;top:80.74%;--c:#6b96ff"><b>Gemini</b><span>Google</span></div><div class="q-seat" style="left:13.86%;top:38.26%;--c:#44dc8f"><b>Kimi</b><span>Moonshot AI</span></div></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 07 · V · PIELOGIC ═══ -->
+<section class="slide ini" id="i5">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative V</span><a class="dom" href="https://pielogic.com" target="_blank" rel="noopener">pielogic.com ↗</a><span class="tag t-demo">Published</span></div>
+      <h2>PieLogic<em>The Book &amp; Publication Arm</em></h2>
+      <p class="role">Publishing &amp; Intellectual Enlightenment</p>
+      <p class="pitch">The coalition’s publishing arm, advancing intellectual and economic enlightenment through books, research papers, complimentary chapter PDFs and free digital editions.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd><em>Inclusionism: Finally!</em> (418 pages), <em>HUMAN INTELLIGENCE: The Final Say</em>, and <em>No More NPCs</em> for the next generations.</dd></div>
+        <div><dt>Proof today</dt><dd>Two published titles, English and Simplified Chinese editions of the manifesto, free digital downloads, chapter giveaways and previews of forthcoming publications.</dd></div>
+        <div><dt>Next milestone</dt><dd>The release of <em>No More NPCs</em>, with <em>RISE OF THE CYBERGS</em> currently in development.</dd></div>
+      </dl>
+      <p class="entity">Publishing division · DigiPie International PBC</p>
+    </div>
+    <div class="ini-art"><div class="shelf"><div class="book"><img class="contain" src="assets/pae-cover.jpg" alt="Inclusionism: Finally!"><small>Book I</small></div><div class="book mid"><img src="assets/cover-en.jpg" alt="Human Intelligence"><small>The Manifesto</small></div><div class="book"><img src="assets/no-more-npcs.jpg" alt="No More NPCs"><small>In development</small></div></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 08 · VI · DIGIPIE ═══ -->
+<section class="slide ini flip" id="i6">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative VI</span><span class="dom">digipie.com · coming soon</span><span class="tag t-dev">In development</span></div>
+      <h2>DigiPie<em>The People’s Autonomous Economy</em></h2>
+      <p class="role">Locally Embedded Digital Economies (LEDE)</p>
+      <p class="pitch">Transforming NIMBY into WIMBY through Locally Embedded Digital Economies (LEDE). DigiPie is designed to embed economic participation within VTCNZE host communities, incentivizing residents to support local merchants while enabling merchants to cultivate fierce customer loyalty.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>A digital economic platform connecting households, merchants and host communities through CETEs (Consumer Earned Tokenized Equities) — earned through participation, not bought on speculation.</dd></div>
+        <div><dt>Proof today</dt><dd>Platform foundations built (Next.js · Supabase), backed by 20+ years of economic-systems R&amp;D.</dd></div>
+        <div><dt>Next milestone</dt><dd>Resume platform development in preparation for the first LEDE community testbed.</dd></div>
+      </dl>
+      <p class="closer">Local Consumption. Local Loyalty. Local Prosperity.</p>
+      <p class="entity">DigiPie International PBC</p>
+    </div>
+    <div class="ini-art"><div class="pie-wrap"><div class="pie"></div><div class="pie-center"><b>PAE</b><span>Your slice</span></div><span class="pie-label" style="left:0;top:8%">Consumers</span><span class="pie-label" style="right:0;top:16%">Businesses</span><span class="pie-label" style="left:0;bottom:16%">Communities</span><span class="pie-label" style="right:0;bottom:8%">Nations</span></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 09 · VII · VTCNZE ═══ -->
+<section class="slide ini teal" id="i7">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative VII</span><a class="dom" href="https://verticalstack.energy" target="_blank" rel="noopener">verticalstack.energy ↗</a><span class="tag t-prop">Proposed</span></div>
+      <h2 class="long">Vertical Stack<br>Technology Coalition for<br>Near-Zero Emissions PBC<em>Stacking the Future of Energy</em></h2>
+      <p class="role">Vertical Sodium-Ion Battery Storage Towers · VTCNZE PBC</p>
+      <p class="pitch">Non-flammable sodium-ion storage, stacked vertically on existing urban land, near the AI-era load, with a proposed 40% share of distributable profits for host communities.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>Patent-pending V-Stack towers, owned through a proposed Vertical Stack SPV with a WIMBY split: 40% of distributable profits to the host community, the largest share. Flagship market: San Francisco.</dd></div>
+        <div><dt>Proof today</dt><dd>Candidate SF sites under evaluation: Potrero Switchyard, Hunters Point Substation, the Bayview data-center campus and Port of SF piers. PG&amp;E reports a 12.7 GW data-center demand pipeline; the CAISO queue runs 5+ years.</dd></div>
+        <div><dt>Next milestone</dt><dd>Securing the first San Francisco site and first-of-a-kind (FOAK) proposal through the first Vertical Stack SPV. Potentially ≈600 GWh of U.S. grid storage in ≈48 months.</dd></div>
+      </dl>
+      <p class="entity">VTCNZE PBC · Vertical Stack SPVs proposed as localized operating enterprises</p>
+    </div>
+    <div class="ini-art"><div class="tower-label"><b>Will San Francisco Lead the Way?</b><span>Flagship · sites under evaluation</span></div><div class="tower-wrap"><div class="tower t3"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tower t1"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="tower t2"><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i class=on></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 10 · VIII · THE CYBERG MOVEMENT ═══ -->
+<section class="slide ini flip" id="i8">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative VIII</span><a class="dom" href="https://cyberging.org" target="_blank" rel="noopener">cyberging.org ↗</a><span class="tag t-live">Launching</span></div>
+      <h2>The CYBERG™ Movement<em>The Next Generation of Leaders</em></h2>
+      <p class="role">Empowering the Underserved Through Access to Intelligence</p>
+      <p class="pitch">Human Intelligence + Allied Intelligence = Cyberg™: people who lead with AI without handing over the wheel.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>Education and community that teach students, founders and leaders the method the Quorum + One already uses.</dd></div>
+        <div><dt>Proof today</dt><dd>cyberging.org is live. Cyberg™ workshops on Talkspresso begin with its official launch in early 2027.</dd></div>
+        <div><dt>Next milestone</dt><dd>Pursue collaboration with Chicago Public Schools (CPS) to introduce voice-enabled Allied Intelligence learning methodologies, particularly benefiting underserved students and those facing literacy challenges.</dd></div>
+      </dl>
+      <p class="closer">We see smartphones as synapses in a vast intellectual network — gateways to intelligence, opportunity and empowerment.</p>
+      <p class="entity">A BWRCI initiative</p>
+    </div>
+    <div class="ini-art"><div class="frame"><img src="assets/cyberg-education.jpg" alt="Cyberg network: YOU connected with five AI partners"></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 11 · IX · TALKSPRESSO ═══ -->
+<section class="slide ini" id="i9">
+  <div class="slide-in ini-grid">
+    <div class="ini-copy">
+      <div class="meta"><span class="no">Initiative IX</span><a class="dom" href="https://talkspresso.com/maxbruce" target="_blank" rel="noopener">talkspresso.com/maxbruce ↗</a><span class="tag t-dev">Launching · Early 2027</span></div>
+      <h2>Talkspresso<em>Live with MAXBRUCE, the Quorum Present</em></h2>
+      <p class="role">Deep Conversations with the Founder, Author &amp; Quorum</p>
+      <p class="pitch">One-on-one sessions where human and Allied Intelligence think together, live, through book signings, Cyberg sessions and charter briefings.</p>
+      <dl class="facts">
+        <div><dt>What it is</dt><dd>A live partnership platform connecting foundations, nonprofits, schools and community leaders with MAXBRUCE and the Quorum. Designed to help sponsors support responsible and productive AI education — especially for underserved inner-city youth and students facing literacy challenges — through human-led, verbal-first methods that strengthen judgment, communication and independent thinking.</dd></div>
+        <div><dt>Proof today</dt><dd>The platform is currently being configured for live educational sessions, school briefings, personalized book signings and Cyberg™ workshops, with an official launch scheduled for early 2027.</dd></div>
+        <div><dt>Next milestone</dt><dd>Establish sponsored pathways linking foundations and nonprofits with schools and youth-serving organizations, focused on verbal-first AI engagement, privacy, critical thinking and MVUP development.</dd></div>
+      </dl>
+      <p class="entity">A BWRCI initiative</p>
+    </div>
+    <div class="ini-art"><div class="session"><div class="session-top"><span class="live-dot">Session preview</span><span>The Quorum present</span></div><div class="seats"><div class="seat host"><b>MAXBRUCE</b><small>Host · The + One</small><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div><div class="seat" style="--c:#9b8cff"><b>Claude</b><small>Allied Intelligence</small><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div><div class="seat" style="--c:#3fd9c0"><b>GT Sage</b><small>Allied Intelligence</small><div class="wave"><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 12 · HIERARCHY ═══ -->
+<section class="slide hier" id="structure">
+  <div class="slide-in">
+    <div class="sec-head"><span class="prep">Structure</span><h2>Corporate &amp; <em>Initiative Hierarchy</em></h2><p>DigiPie International PBC is the presenting enterprise and investment vehicle. BWRCI retains its distinct self-regulatory identity.</p></div>
+    <div class="hier-wrap">
+<svg xmlns="http://www.w3.org/2000/svg" class="hier-svg" role="img" aria-label="Corporate and initiative hierarchy" viewBox="0 0 1824 880" font-family="Inter, 'Inter Display', system-ui, sans-serif">
+
+<path d="M617 121 H670" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1153 121 H1207" fill="none" stroke="#C9CCD6" stroke-width="2" stroke-dasharray="10 7"/>
+<path d="M335 188 V230 M161 230 H450 M161 230 V273 M450 230 V273" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M161 392 V445" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M450 392 V418 H598 V789" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M579 485.5 H598" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M579 586.5 H598" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M579 687.5 H598" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M579 788.5 H598" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M161 542 V575" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M912 188 V295" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M912 430 V488" fill="none" stroke="#C9CCD6" stroke-width="2" stroke-dasharray="10 7"/>
+<path d="M900 241 H912" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1488 188 V230 M1432 230 H1786 M1432 230 V698 M1786 230 V607" fill="none" stroke="#C9CCD6" stroke-width="2" stroke-dasharray="10 7"/>
+<path d="M1411 333.0 H1432" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1411 424.5 H1432" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1411 516.0 H1432" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1411 607.5 H1432" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1411 699.0 H1432" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1765 333.0 H1786" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1765 424.5 H1786" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1765 516.0 H1786" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<path d="M1765 607.5 H1786" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<rect x="53" y="53" width="564" height="135" rx="14" fill="#3D3591" stroke="#8B80F0" stroke-width="2"/>
+<text x="335.0" y="106.75" text-anchor="middle" dy=".35em" font-size="38" font-weight="500" fill="#FFFFFF">DigiPie International PBC</text>
+<text x="335.0" y="144.06" text-anchor="middle" dy=".35em" font-size="25" fill="#D9D4FF">Parent Enterprise · Investment Vehicle</text>
+<rect x="670" y="53" width="483" height="135" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="911.5" y="105.1" text-anchor="middle" dy=".35em" font-size="40" font-weight="600" fill="#FBE3A2">MAXBRUCE</text>
+<text x="911.5" y="145.3" text-anchor="middle" dy=".35em" font-size="28" fill="#E8C46A">Solo founder</text>
+<rect x="1207" y="53" width="563" height="135" rx="14" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1488.5" y="105.1" text-anchor="middle" dy=".35em" font-size="40" font-weight="600" fill="#FFFFFF">BWRCI</text>
+<text x="1488.5" y="145.3" text-anchor="middle" dy=".35em" font-size="28" fill="#9FF0D6">Nonprofit SRO</text>
+<rect x="32" y="273" width="258" height="119" rx="14" fill="#3D3591" stroke="#8B80F0" stroke-width="2"/>
+<text x="161.0" y="322.6" text-anchor="middle" dy=".35em" font-size="36" font-weight="600" fill="#FFFFFF">TAS PBC</text>
+<text x="161.0" y="354.82" text-anchor="middle" dy=".35em" font-size="18" fill="#D9D4FF">Wholly Owned Subsidiary</text>
+<rect x="322" y="273" width="257" height="119" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="450.5" y="322.6" text-anchor="middle" dy=".35em" font-size="36" font-weight="600" fill="#FBE3A2">Publishing</text>
+<text x="450.5" y="354.82" text-anchor="middle" dy=".35em" font-size="18" fill="#E8C46A">Operating Division</text>
+<rect x="32" y="445" width="258" height="97" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="161.0" y="493.5" text-anchor="middle" dy=".35em" font-size="38" font-weight="600" fill="#FBE3A2">OCUP™</text>
+<rect x="32" y="575" width="258" height="225" rx="16" fill="none" stroke="#C9CCD6" stroke-width="2" stroke-dasharray="12 8"/>
+<rect x="53" y="595" width="216" height="82" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="161.0" y="636.0" text-anchor="middle" dy=".35em" font-size="30" font-weight="500" fill="#FBE3A2">AEGES repo</text>
+<rect x="53" y="697" width="216" height="82" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="161.0" y="738.0" text-anchor="middle" dy=".35em" font-size="30" font-weight="500" fill="#FBE3A2">QSAFP repo</text>
+<rect x="322" y="445" width="257" height="81" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="450.5" y="485.5" text-anchor="middle" dy=".35em" font-size="28" font-weight="500" fill="#FBE3A2">Inclusionism</text>
+<rect x="322" y="546" width="257" height="81" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="450.5" y="586.5" text-anchor="middle" dy=".35em" font-size="28" font-weight="500" fill="#FBE3A2">The Final Say</text>
+<rect x="322" y="647" width="257" height="81" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="450.5" y="677.25" text-anchor="middle" dy=".35em" font-size="26" font-weight="500" fill="#FBE3A2">No More NPCs</text>
+<text x="450.5" y="701.62" text-anchor="middle" dy=".35em" font-size="15" fill="#E8C46A">In Development</text>
+<rect x="322" y="748" width="257" height="81" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="450.5" y="778.25" text-anchor="middle" dy=".35em" font-size="24" font-weight="500" fill="#FBE3A2">Rise of the Cybergs</text>
+<text x="450.5" y="801.38" text-anchor="middle" dy=".35em" font-size="15" fill="#E8C46A">In Development</text>
+<rect x="652" y="200" width="248" height="84" rx="12" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="776" y="225" text-anchor="middle" dy=".35em" font-size="17" font-weight="600" fill="#FBE3A2">Multiple Patent Assignments</text>
+<rect x="668" y="245" width="104" height="28" rx="6" fill="#D9A93B" fill-opacity="0.22" stroke="#D9A93B" stroke-width="1.6"/>
+<text x="720" y="259" text-anchor="middle" dy=".35em" font-size="15" fill="#FBE3A2">Completed</text>
+<rect x="782" y="245" width="104" height="28" rx="6" fill="none" stroke="#D9A93B" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="834" y="259" text-anchor="middle" dy=".35em" font-size="15" fill="#E8C46A">Planned</text>
+<rect x="761" y="295" width="301" height="135" rx="14" fill="#3D3591" stroke="#8B80F0" stroke-width="2"/>
+<text x="911.5" y="347.1" text-anchor="middle" dy=".35em" font-size="38" font-weight="600" fill="#FFFFFF">VTCNZE PBC</text>
+<text x="911.5" y="386.06" text-anchor="middle" dy=".35em" font-size="28" fill="#D9D4FF">Vertical Stack</text>
+<rect x="761" y="488" width="301" height="97" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="911.5" y="526.25" text-anchor="middle" dy=".35em" font-size="32" font-weight="600" fill="#FBE3A2">LEDE App</text>
+<text x="911.5" y="554.34" text-anchor="middle" dy=".35em" font-size="15" fill="#E8C46A">Locally Embedded Digital Economies</text>
+<rect x="1110" y="295.0" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1132" y="333.0" dy=".35em" font-size="30" fill="#FFFFFF">I · Final Say</text>
+<rect x="1110" y="386.5" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1132" y="424.5" dy=".35em" font-size="30" fill="#FFFFFF">II · OCUP</text>
+<rect x="1110" y="478.0" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1132" y="516.0" dy=".35em" font-size="30" fill="#FFFFFF">III · QVN</text>
+<rect x="1110" y="569.5" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1132" y="607.5" dy=".35em" font-size="30" fill="#FFFFFF">IV · Quorum</text>
+<rect x="1110" y="661.0" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1132" y="699.0" dy=".35em" font-size="30" fill="#FFFFFF">V · PieLogic</text>
+<rect x="1464" y="295.0" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1486" y="333.0" dy=".35em" font-size="30" fill="#FFFFFF">VI · DigiPie</text>
+<rect x="1464" y="386.5" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1486" y="424.5" dy=".35em" font-size="30" fill="#FFFFFF">VII · VTCNZE</text>
+<rect x="1464" y="478.0" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1486" y="516.0" dy=".35em" font-size="30" fill="#FFFFFF">VIII · CYBERG™</text>
+<rect x="1464" y="569.5" width="301" height="76" rx="10" fill="#0E4F43" stroke="#3CCFA4" stroke-width="2"/>
+<text x="1486" y="607.5" dy=".35em" font-size="30" fill="#FFFFFF">IX · Talkspresso</text>
+<rect x="1464" y="690" width="301" height="92" rx="14" fill="#33280E" stroke="#D9A93B" stroke-width="2"/>
+<text x="1614.5" y="727.2" text-anchor="middle" dy=".35em" font-size="25" font-weight="600" fill="#FBE3A2">WEBSITES &amp; DOMAINS</text>
+<text x="1614.5" y="751.5" text-anchor="middle" dy=".35em" font-size="16" fill="#E8C46A">Portfolio-wide supporting asset</text>
+<text x="690" y="632" font-size="14" font-weight="600" letter-spacing="2.5" fill="#8C93A8">LEGEND</text>
+<rect x="690" y="654" width="22" height="18" rx="4" fill="#3D3591" stroke="#8B80F0" stroke-width="1.6"/>
+<text x="724" y="663" dy=".35em" font-size="17" fill="#D7DAE3">Corporate entity</text>
+<rect x="690" y="684" width="22" height="18" rx="4" fill="#0E4F43" stroke="#3CCFA4" stroke-width="1.6"/>
+<text x="724" y="693" dy=".35em" font-size="17" fill="#D7DAE3">BWRCI &amp; its initiatives</text>
+<rect x="690" y="714" width="22" height="18" rx="4" fill="#33280E" stroke="#D9A93B" stroke-width="1.6"/>
+<text x="724" y="723" dy=".35em" font-size="17" fill="#D7DAE3">Supporting asset</text>
+<path d="M690 753 H712" fill="none" stroke="#C9CCD6" stroke-width="2"/>
+<text x="724" y="753" dy=".35em" font-size="17" fill="#D7DAE3">Ownership</text>
+<path d="M690 783 H712" fill="none" stroke="#C9CCD6" stroke-width="2" stroke-dasharray="10 7"/>
+<text x="724" y="783" dy=".35em" font-size="17" fill="#D7DAE3">Operational / governance</text>
+<rect x="690" y="804" width="10" height="18" rx="3" fill="#D9A93B" fill-opacity="0.3" stroke="#D9A93B" stroke-width="1.4"/>
+<rect x="702" y="804" width="10" height="18" rx="3" fill="none" stroke="#D9A93B" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="724" y="813" dy=".35em" font-size="17" fill="#D7DAE3">Patents: completed / planned</text>
+</svg>
+
+    </div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 13 · THE ASK ═══ -->
+<section class="slide ask" id="ask">
+  <div class="slide-in">
+    <div class="sec-head"><span class="prep">The right capital · The right partner</span><h2>The <em>Ask</em></h2><p class="ask-ent">DigiPie International PBC</p></div>
+    <div class="terms"><div><b>$500K</b><span>Capital requested</span></div><div><b>5%</b><span>Equity offered</span></div></div>
+    <div class="ask-grid">
+      <div class="abox">
+        <h3>Asset Portfolio</h3>
+        <ul class="assets">
+          <li data-s="pending">Patent applications &amp; IP</li>
+          <li data-s="owned">Trademarks &amp; applications</li>
+          <li data-s="owned">Proprietary software &amp; code</li>
+          <li data-s="open">Open-core repositories (AEGES, QSAFP)</li>
+          <li data-s="owned">FPGA hardware &amp; engineering evidence</li>
+          <li data-s="owned">Websites, domains &amp; applications</li>
+          <li data-s="licensed">Published works &amp; copyrights</li>
+          <li data-s="owned">Multimedia assets</li>
+          <li data-s="owned">Wholly owned subsidiary</li>
+        </ul>
+        <div class="akey"><span><i class="o"></i>Company-owned</span><span><i class="l"></i>Licensed</span><span><i class="p"></i>Awaiting assignment</span><span><i class="oc"></i>Open-core · public licence</span></div>
+      </div>
+      <div class="abox">
+        <h3>Corporate Financial Position</h3>
+        <div class="fin">
+          <div><b>$0</b><span>Corporate debt</span></div>
+          <div><b>100%</b><span>Bootstrapped to date</span></div>
+          <div><b>Family &amp; Friends</b><span>Existing shareholders</span></div>
+          <div><b>J.P. Morgan Global Shares</b><span>Cap table management</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="philo">
+      <div>
+        <p>We have deliberately prioritized purpose, intellectual property and technological development over near-term monetization.</p>
+        <p>We believe our portfolio presents substantial commercial opportunities and welcome the experience, insight and participation of the right investment partner in realizing them. We seek intellectual capital as well as financial capital.</p>
+      </div>
+      <p class="closer">We are not raising capital to find our purpose. We are raising capital to fulfill it.</p>
+    </div>
+    <div class="legal"><b>PRIVATE &amp; CONFIDENTIAL | DIGIPIE INTERNATIONAL PBC</b> Prepared exclusively for the intended recipient for preliminary discussion purposes. Unauthorized disclosure, copying or distribution is prohibited. If received in error, please notify us at <a class="cfg-email mail"></a> and destroy all copies. This communication does not constitute an offer to sell or a solicitation to purchase securities. Any investment is subject to applicable law, due diligence and definitive agreements. © 2026 DigiPie International PBC. All rights reserved.</div>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<!-- ═══ 14 · THE TEAM ═══ -->
+<section class="slide team" id="team">
+  <div class="slide-in">
+    <div class="sec-head"><span class="prep">Human-led · Allied Intelligence</span><h2>The <em>Team</em></h2><details class="attr"><summary>ⓘ Independence &amp; Attribution</summary><div class="attr-body">Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</div></details></div>
+    <div class="constel">
+      <svg class="links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <ellipse cx="50" cy="44" rx="40" ry="33" fill="none" stroke="#d4af5f" stroke-opacity=".22" stroke-width=".25" stroke-dasharray="1 1"/>
+        <line x1="50" y1="38" x2="27" y2="13" stroke="#9b8cff" stroke-opacity=".5" stroke-width=".25" stroke-dasharray="1 1"/>
+        <line x1="50" y1="38" x2="73" y2="13" stroke="#3fd9c0" stroke-opacity=".5" stroke-width=".25" stroke-dasharray="1 1"/>
+        <line x1="50" y1="38" x2="89" y2="45" stroke="#ff5c78" stroke-opacity=".5" stroke-width=".25" stroke-dasharray="1 1"/>
+        <line x1="50" y1="66" x2="50" y2="76" stroke="#44dc8f" stroke-opacity=".5" stroke-width=".25" stroke-dasharray="1 1"/>
+        <line x1="50" y1="38" x2="11" y2="45" stroke="#6b96ff" stroke-opacity=".5" stroke-width=".25" stroke-dasharray="1 1"/>
+      </svg>
+      <div class="keyholder"><img src="assets/maxbruce-team.jpg" alt="Max Davis (MAXBRUCE)"><b>MAXBRUCE</b><span class="kr">The Keyholder</span><small>Solo Founder · Inventor · Author</small></div>
+      <div class="ally" style="left:27%;top:21%;--c:#9b8cff"><img src="assets/q-claude.jpg" alt="Claude"><b>Claude</b><span class="ar">The Architect</span><p>Turns raw vision into load-bearing specifications, systems and code.</p></div>
+      <div class="ally" style="left:73%;top:21%;--c:#3fd9c0"><img src="assets/q-gt-sage.jpg" alt="GT Sage"><b>GT Sage</b><span class="ar">The Sage</span><p>Synthesizer, challenger and keeper of the through-line.</p></div>
+      <div class="ally" style="left:89%;top:52%;--c:#ff5c78"><img src="assets/q-grok.jpg" alt="Grok"><b>Grok</b><span class="ar">The Sentinel</span><p>The pressure test. Challenges every assumption before it ships.</p></div>
+      <div class="ally" style="left:50%;top:84%;--c:#44dc8f"><img src="assets/q-kimi.jpg" alt="Kimi"><b>Kimi</b><span class="ar">The Bridge</span><p>Carries meaning, tone and nuance between English and Chinese.</p></div>
+      <div class="ally" style="left:11%;top:52%;--c:#6b96ff"><img src="assets/q-gemini.jpg" alt="Gemini"><b>Gemini</b><span class="ar">The Polymath</span><p>Grounds bold designs in live, cross-domain reality.</p></div>
+    </div>
+    <div class="team-foot">
+      <blockquote><q>Use intelligence boldly. Keep responsibility human.</q><cite>— GT Sage</cite></blockquote>
+      <div class="contact"><div><b>Founder</b>Max Davis · MAXBRUCE · Chicago</div><div class="cfg-founder-email-row"><b>Email</b><a class="cfg-founder-email mail"></a></div><div><b>Appointments</b><a class="cfg-appt" href="#" target="_blank" rel="noopener"></a></div></div>
+    </div>
+    <p class="motto-end">IN HOC UNA SUMUS</p>
+    <p class="attr-print print-only"><b>INDEPENDENCE &amp; ATTRIBUTION</b> Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</p>
+  </div>
+  <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
+</section>
+
+<div class="ctl" aria-label="Deck controls">
+  <button class="nav" id="prev" aria-label="Previous slide">↑</button>
+  <button class="nav" id="next" aria-label="Next slide">↓</button>
+  <button class="pdf" id="pdf">⬇ Save as PDF</button>
 </div>
-<img class="magnify" id="magnify" alt="" aria-hidden="true">
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Cover, enlarged"><button class="close" type="button" aria-label="Close">×</button><img alt=""></div>
 
-<script src="motion-videos.js"></script>
 <script>
-(function () {
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var body = document.body;
+/* ═══ DECK SETTINGS — edit these for each investor ═══ */
+const DECK = {
+  investor: "Prepared for TAWANI Ventures",
+  date: "November 2026",
+  confidential: "Private & Confidential | DigiPie International PBC",
+  email: "legal@ocup.ai",          // confidentiality notice address
+  contact: "maxbruce@ocup.ai",     // where private-briefing requests go
+  founderEmail: "maxbruce@ocup.ai",  // founder email on the Team page
+  appointments: "https://talkspresso.com/maxbruce",
+  statcounter: { project: "13355382", security: "83a8af32" }   // Existing TheFinalSay.org project
+};
+/* ═══════════════════════════════════════════════════ */
 
-  /* ---------- Background video: robust start (same approach as OCUP.ai) ---------- */
-  var VIDEO_SPEED = 0.85;          // 1 = native speed; lower = more ceremonial
-  var PLAY_ON_PHONES = true;       // false = still poster on phones (saves data)
-  (function initStage() {
-    var video = document.getElementById('stageVideo');
-    if (!video) return;
-    var isNarrow = window.matchMedia('(max-width: 640px)').matches;
-    var saveData = !!(navigator.connection && navigator.connection.saveData);
-    if (reduceMotion || saveData || (isNarrow && !PLAY_ON_PHONES)) { body.classList.add('is-static-bg'); return; }
-    video.muted = true; video.setAttribute('muted', ''); video.setAttribute('playsinline', '');
-    function speed() { video.defaultPlaybackRate = VIDEO_SPEED; video.playbackRate = VIDEO_SPEED; }
-    speed();
-    var failed = false;
-    function tryPlay() {
-      if (failed || !video.paused || document.hidden) return;
-      var p = video.play();
-      if (p && p.then) p.then(function () { speed(); body.classList.remove('is-static-bg'); }).catch(function () {});
-    }
-    video.addEventListener('playing', function () { speed(); body.classList.remove('is-static-bg'); });
-    function giveUp() { failed = true; body.classList.add('is-static-bg'); }
-    video.addEventListener('error', giveUp);
-    var srcs = video.querySelectorAll('source');
-    if (srcs.length) srcs[srcs.length - 1].addEventListener('error', giveUp);
-    ['loadedmetadata', 'loadeddata', 'canplay', 'canplaythrough', 'stalled', 'suspend'].forEach(function (e) { video.addEventListener(e, tryPlay); });
-    window.addEventListener('pageshow', tryPlay);
-    window.addEventListener('focus', tryPlay);
-    window.addEventListener('orientationchange', function () { setTimeout(tryPlay, 300); });
-    document.addEventListener('visibilitychange', function () { if (!document.hidden) tryPlay(); });
-    ['touchstart', 'pointerdown', 'click', 'scroll', 'keydown'].forEach(function (e) { window.addEventListener(e, tryPlay, { passive: true }); });
-    var tries = 0, timer = setInterval(function () { if (failed || !video.paused || ++tries > 12) { clearInterval(timer); return; } tryPlay(); }, 1600);
-    if (video.paused) body.classList.add('is-static-bg');
-    tryPlay();
-  })();
+const $$=q=>document.querySelectorAll(q);
+$$('.cfg-investor').forEach(e=>e.textContent=DECK.investor);
+$$('.cfg-email').forEach(e=>{e.textContent=DECK.email;if(e.tagName==='A')e.href='mailto:'+DECK.email});
+$$('.cfg-date').forEach(e=>e.textContent=DECK.date);
+const contact=DECK.contact||DECK.email;
+$$('.cfg-contact').forEach(e=>{e.textContent=contact;if(e.tagName==='A')e.href='mailto:'+contact});
+$$('.cfg-request').forEach(a=>a.href='mailto:'+contact+'?subject='+encodeURIComponent('Request: private investment briefing (DigiPie International PBC)'));
+if(DECK.founderEmail){$$('.cfg-founder-email').forEach(e=>{e.textContent=DECK.founderEmail;e.href='mailto:'+DECK.founderEmail})}else{$$('.cfg-founder-email-row').forEach(e=>e.remove())}
+$$('.cfg-appt').forEach(a=>{a.href=DECK.appointments;a.textContent=DECK.appointments.replace(/^https?:\/\//,'')+' · from early 2027'});
+const slides=[...$$('.slide')];
+slides.forEach((s,i)=>{const p=s.querySelector('.pg');if(p)p.textContent=(i+1)+' / '+slides.length;const c=s.querySelector('.conf');if(c)c.textContent=DECK.confidential});
 
-  /* ---------- Scroll: dim the video as you read, top bar state ---------- */
-  var ticking = false;
-  function onScroll() {
-    var y = window.scrollY || document.documentElement.scrollTop;
-    var vh = window.innerHeight || 800;
-    var d = 0.08 + Math.min(y / (vh * 0.9), 1) * 0.6;      // 0.08 at the top -> 0.68 once you're reading
-    document.documentElement.style.setProperty('--dim', d.toFixed(3));
-    body.classList.toggle('scrolled', y > 40);
-    body.classList.toggle('past-hero', y > vh * 0.6);
-    ticking = false;
-  }
-  window.addEventListener('scroll', function () { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
-  window.addEventListener('resize', onScroll);
-  onScroll();
+const cur=()=>{let best=0,d=1e9;slides.forEach((s,i)=>{const t=Math.abs(s.getBoundingClientRect().top);if(t<d){d=t;best=i}});return best};
+const go=n=>slides[Math.max(0,Math.min(slides.length-1,n))].scrollIntoView({behavior:'smooth'});
+document.getElementById('next').onclick=()=>go(cur()+1);
+document.getElementById('prev').onclick=()=>go(cur()-1);
+document.getElementById('pdf').onclick=()=>window.print();
+addEventListener('keydown',e=>{if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur()+1)}if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur()-1)}});
 
-  /* ---------- Mobile menu ---------- */
-  var btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
-  btn.addEventListener('click', function () { var o = nav.classList.toggle('open'); btn.setAttribute('aria-expanded', o ? 'true' : 'false'); });
-  nav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }); });
-
-  /* ---------- Reveal on scroll ---------- */
-  var items = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !reduceMotion) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    items.forEach(function (el) { io.observe(el); });
-  } else { items.forEach(function (el) { el.classList.add('in'); }); }
-
-  /* ---------- Hover magnifier (desktop mice only) ---------- */
-  (function () {
-    if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-    var mag = document.getElementById('magnify'), cur = null;
-    function place(img) {
-      var r = img.getBoundingClientRect(), k = img.closest('.gift-art') ? 1.45 : 1.85;
-      var w = r.width * k, h = r.height * k, vw = window.innerWidth, vh = window.innerHeight, m = 16;
-      var maxH = vh - 2 * m; if (h > maxH) { w *= maxH / h; h = maxH; }
-      var x = r.left + r.width / 2 - w / 2, y = r.top + r.height / 2 - h / 2;
-      x = Math.max(m, Math.min(vw - w - m, x)); y = Math.max(m, Math.min(vh - h - m, y));
-      mag.style.width = w + 'px'; mag.style.height = h + 'px'; mag.style.left = x + 'px'; mag.style.top = y + 'px';
-    }
-    function show(img) {
-      if (cur) cur.classList.remove('is-zoomed');
-      cur = img; img.classList.add('is-zoomed');
-      if (mag.getAttribute('src') !== (img.currentSrc || img.src)) mag.src = img.currentSrc || img.src;
-      place(img); mag.classList.add('on');
-    }
-    function hide() { if (cur) cur.classList.remove('is-zoomed'); cur = null; mag.classList.remove('on'); }
-    document.querySelectorAll('.covers img, .gift-art img').forEach(function (img) {
-      img.addEventListener('mouseenter', function () { show(img); });
-      img.addEventListener('mouseleave', function () { if (cur === img) hide(); });
-    });
-    window.addEventListener('scroll', function () { if (cur) place(cur); }, { passive: true });
-    window.addEventListener('resize', hide);
-    document.addEventListener('click', hide);
-  })();
-
-  /* ---------- H.A.T. Treaty modal ---------- */
-  (function () {
-    var lastFocus = null;
-    function openM(m) {
-      lastFocus = document.activeElement;
-      m.classList.add('open'); document.body.style.overflow = 'hidden';
-      var card = m.querySelector('.modal-card'); card.scrollTop = 0;
-      m.querySelector('[data-close]').focus();
-    }
-    function closeM(m) { m.classList.remove('open'); document.body.style.overflow = ''; if (lastFocus && lastFocus.focus) lastFocus.focus(); }
-    document.querySelectorAll('[data-open]').forEach(function (b) {
-      var m = document.getElementById(b.getAttribute('data-open')); if (!m) return;
-      b.addEventListener('click', function (e) { e.preventDefault(); openM(m); });
-    });
-    document.querySelectorAll('.modal').forEach(function (m) {
-      m.addEventListener('click', function (e) { if (e.target === m || e.target.hasAttribute('data-close')) closeM(m); });
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key !== 'Escape') return;
-      document.querySelectorAll('.modal.open').forEach(closeM);
-    });
-  })();
-
-  /* ---------- Cover lightbox (click / tap to enlarge) ---------- */
-  (function () {
-    var lb = document.getElementById('lightbox'), big = lb.querySelector('img'), last = null;
-    function open(img) {
-      last = img; big.src = img.currentSrc || img.src; big.alt = img.alt;
-      lb.classList.add('open'); document.body.style.overflow = 'hidden'; lb.querySelector('.close').focus();
-      if (typeof gtag === 'function') gtag('event', 'cover_zoom', { cover: img.getAttribute('src') });
-    }
-    function close() { lb.classList.remove('open'); document.body.style.overflow = ''; if (last) last.focus && last.focus(); }
-    document.querySelectorAll('.covers img, .gift-art img').forEach(function (img) {
-      img.setAttribute('tabindex', '0'); img.setAttribute('role', 'button');
-      img.addEventListener('click', function () { open(img); });
-      img.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
-    });
-    lb.addEventListener('click', close);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb.classList.contains('open')) close(); });
-  })();
-
-  /* ---------- Share links ---------- */
-  var url = 'https://thefinalsay.org';
-  var msg = 'HUMAN INTELLIGENCE: The Final Say. The Autonomous Era has arrived. Let\'s keep humans in control. Free to read:';
-  var toast = document.getElementById('toast');
-  function say(t) { toast.textContent = t; toast.classList.add('on'); setTimeout(function () { toast.classList.remove('on'); }, 2200); }
-  var links = {
-    email: 'mailto:?subject=' + encodeURIComponent('A book worth your time: HUMAN INTELLIGENCE, The Final Say') + '&body=' + encodeURIComponent(msg + ' ' + url),
-    whatsapp: 'https://wa.me/?text=' + encodeURIComponent(msg + ' ' + url),
-    x: 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(msg) + '&url=' + encodeURIComponent(url),
-    linkedin: 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url),
-    facebook: 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url)
-  };
-  document.querySelectorAll('[data-share]').forEach(function (el) {
-    var kind = el.getAttribute('data-share');
-    if (links[kind]) el.setAttribute('href', links[kind]);
-    el.addEventListener('click', function (ev) {
-      if (typeof gtag === 'function') gtag('event', 'share', { method: kind, content_type: 'site' });
-      if (kind === 'copy') {
-        ev.preventDefault();
-        var done = function () { say('Link copied: ' + url); };
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, done);
-        else { var t = document.createElement('textarea'); t.value = url; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); done(); }
-      }
-    });
-  });
-
-  /* ---------- Analytics events for key actions ---------- */
-  document.addEventListener('click', function (ev) {
-    var a = ev.target.closest('[data-track]');
-    if (!a || typeof gtag !== 'function') return;
-    var kind = a.getAttribute('data-track'), place = a.getAttribute('data-place') || 'unknown';
-    if (kind === 'download') gtag('event', 'file_download', { file_name: (a.getAttribute('href') || '').split('/').pop(), edition: a.getAttribute('data-edition'), button_placement: place });
-    else gtag('event', kind + '_click', { button_placement: place });
-  });
-
-  /* ---------- Watch: first three videos from motion-videos.js ---------- */
-  (function () {
-    var box = document.getElementById('watchThumbs');
-    var list = (window.MOTION_VIDEOS || []).slice(0, 3);
-    function vid(t) { var m = String(t || '').match(/(?:shorts\/|embed\/|live\/|[?&]v=|youtu\.be\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : null; }
-    list.forEach(function (v) {
-      var id = vid(v.url); if (!id) return;
-      var a = document.createElement('a'); a.className = 'thumb reveal in'; a.href = 'videos.html';
-      var img = document.createElement('img'); img.loading = 'lazy'; img.alt = v.label || 'Video'; img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
-      var play = document.createElement('span'); play.className = 'play';
-      var cap = document.createElement('span'); cap.className = 'cap'; cap.textContent = v.label || '';
-      a.appendChild(img); a.appendChild(play); a.appendChild(cap); box.appendChild(a);
-    });
-    if (!box.children.length) document.getElementById('watch').style.display = 'none';
-  })();
-})();
-</script>
-
-<!-- Default Statcounter code for TheFinalSay.org
-http://TheFinalSay.org -->
-<script type="text/javascript">
-var sc_project=13355382;
-var sc_invisible=0;
-var sc_security="83a8af32";
-var scJsHost = "https://";
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript><div class="statcounter"><a title="Web Analytics"
-href="https://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="https://c.statcounter.com/13355382/0/83a8af32/0/"
-alt="Web Analytics"
-referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-<!-- End of Statcounter Code -->
-<div class="ia-overlay" id="iaModal" role="dialog" aria-modal="true" aria-labelledby="iaTitle">
-  <div class="ia-card">
-    <button type="button" class="ia-close" data-ia-close aria-label="Close">×</button>
-    <div class="ia-eyebrow">The Quorum + One</div>
-    <div class="ia-title" id="iaTitle">Independence &amp; Attribution</div>
-    <p class="ia-sub">Who the Quorum is, and who it is not.</p>
-    <ul class="ia-list">
-      <li><span aria-hidden="true">🧭</span><span>The Quorum is an author-organized exercise in Allied Intelligence collaboration, not a corporate consortium or a standards or certification authority.</span></li>
-      <li><span aria-hidden="true">🏷️</span><span>Naming models or their developers—including OpenAI, Anthropic, Google, xAI, DeepSeek, and Moonshot AI—does not imply those organizations sponsored, endorsed, approved, or participated institutionally in this book, this site, the Quorum, or OCUP.</span></li>
-      <li><span aria-hidden="true">💬</span><span>Model responses are not official developer positions; their agreement does not constitute independently verified scientific evidence.</span></li>
-      <li><span aria-hidden="true">✋</span><span>Selection, editorial judgment, verification, and responsibility remain human.</span></li>
-    </ul>
-  </div>
-</div>
-<script>
-(function () {
-  var m = document.getElementById('iaModal'); if (!m) return; var last = null;
-  function open(e) { if (e) e.preventDefault(); last = document.activeElement; m.classList.add('open'); document.body.style.overflow = 'hidden'; m.querySelector('[data-ia-close]').focus();
-    if (typeof gtag === 'function') gtag('event', 'attribution_open', { button_placement: (e && e.currentTarget && e.currentTarget.getAttribute('data-place')) || 'page' }); }
-  function close() { m.classList.remove('open'); document.body.style.overflow = ''; if (last && last.focus) last.focus(); }
-  document.querySelectorAll('[data-ia-open]').forEach(function (b) { b.addEventListener('click', open); });
-  m.addEventListener('click', function (e) { if (e.target === m || e.target.hasAttribute('data-ia-close')) close(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.classList.contains('open')) close(); });
-})();
-</script>
+/* Statcounter: loads only once a project number is set; counter stays invisible */
+if(DECK.statcounter.project){
+  window.sc_project=+DECK.statcounter.project;window.sc_invisible=1;window.sc_security=DECK.statcounter.security;
+  const s=document.createElement('script');s.async=true;s.src='https://www.statcounter.com/counter/counter.js';document.body.appendChild(s);
+}</script>
 </body>
 </html>
