@@ -308,7 +308,37 @@ a.mail{border-bottom:1px solid currentColor;color:inherit}
   .team .motto-end{margin-top:.8vh}
   .team .team-foot{margin-top:2vh;padding-top:1.1vh}
 }
+@media print{
+  html,body,*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  html,body{background:var(--ink)}
+  .slide{background:var(--ink)}
+  .slide:nth-child(even){background:var(--ink-2)}
+}
 </style>
+
+<!-- Investor personalization: read ?investor=, keep it on this device only, and remove it
+     from the address bar BEFORE any analytics run, so names never reach GA4 or Statcounter.
+     UTM parameters (e.g. utm_content=INV001) stay in the URL for anonymous campaign tracking. -->
+<script>
+(function(){
+  var DEFAULT_NAME = "Prospective Investors", KEY = "briefing-investor", name = "";
+  function clean(s){
+    return String(s || "").replace(/[\u0000-\u001F\u007F<>]/g, "").replace(/\s+/g, " ").trim().slice(0, 120);
+  }
+  try {
+    var u = new URL(window.location.href);
+    if (u.searchParams.has("investor")) {
+      name = clean(u.searchParams.get("investor"));          // URLSearchParams decodes %20, + and %26
+      try { name ? sessionStorage.setItem(KEY, name) : sessionStorage.removeItem(KEY); } catch (e) {}
+      u.searchParams.delete("investor");
+      history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+    } else {
+      try { name = clean(sessionStorage.getItem(KEY)); } catch (e) {}   // keeps the name after a reload
+    }
+  } catch (e) {}
+  window.BRIEFING_INVESTOR = name || DEFAULT_NAME;
+})();
+</script>
 
 <!-- Google Analytics 4 - The Final Say -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JFVT7M58F7"></script>
@@ -316,7 +346,7 @@ a.mail{border-bottom:1px solid currentColor;color:inherit}
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-JFVT7M58F7');
+  gtag('config', 'G-JFVT7M58F7', { page_location: window.location.href });  // investor already removed; UTMs kept
 </script>
 </head>
 <body>
@@ -754,6 +784,7 @@ a.mail{border-bottom:1px solid currentColor;color:inherit}
       <div class="contact"><div><b>Founder</b>Max Davis · MAXBRUCE · Chicago</div><div class="cfg-founder-email-row"><b>Email</b><a class="cfg-founder-email mail"></a></div><div><b>Appointments</b><a class="cfg-appt" href="#" target="_blank" rel="noopener"></a></div></div>
     </div>
     <p class="motto-end">IN HOC UNA SUMUS</p>
+    <span class="pron cfg-investor"></span>
     <p class="attr-print print-only"><b>INDEPENDENCE &amp; ATTRIBUTION</b> Naming an AI developer, company or institution does not imply its endorsement. The Allied Intelligence partners (Claude, GT Sage, Grok, Gemini and Kimi) are tools directed by the founder; their contributions are not official positions of their developers. The intended recipient is named for addressing only.</p>
   </div>
   <footer class="sf"><span><img src="assets/bwrci-crest-sm.png" alt="">DigiPie International PBC · Solo Founder for the Autonomous Era</span><span class="sf-r"><span class="conf"></span> · <span class="pg"></span></span></footer>
@@ -766,9 +797,9 @@ a.mail{border-bottom:1px solid currentColor;color:inherit}
 </div>
 
 <script>
-/* ═══ DECK SETTINGS — edit these for each investor ═══ */
+/* ═══ DECK SETTINGS — investor name comes from the URL (?investor=…); see head script ═══ */
 const DECK = {
-  investor: "Prepared for TAWANI Ventures",
+  investor: "Prepared for " + (window.BRIEFING_INVESTOR || "Prospective Investors"),
   date: "November 2026",
   confidential: "Private & Confidential | DigiPie International PBC",
   email: "legal@ocup.ai",          // confidentiality notice address
